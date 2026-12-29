@@ -1,1265 +1,307 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1" tvg-name="CCTV1" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="央视",CCTV-1综合
-http://ivi.bupt.edu.cn/hls/cctv1hd.m3u8
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视",CCTV-2财经
-http://ivi.bupt.edu.cn/hls/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="3" tvg-name="CCTV3" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="央视",CCTV-3综艺
-http://ivi.bupt.edu.cn/hls/cctv3hd.m3u8
-#EXTINF:-1 tvg-id="4" tvg-name="CCTV4" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="央视",CCTV-4中文国际
-http://ivi.bupt.edu.cn/hls/cctv4hd.m3u8
-#EXTINF:-1 tvg-id="6" tvg-name="CCTV5+" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="央视",CCTV-5+体育
-http://ivi.bupt.edu.cn/hls/cctv5phd.m3u8
-#EXTINF:-1 tvg-id="7" tvg-name="CCTV6" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="央视",CCTV-6电影
-http://ivi.bupt.edu.cn/hls/cctv6hd.m3u8
-#EXTINF:-1 tvg-id="8" tvg-name="CCTV7" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="央视",CCTV-7国防军事
-http://ivi.bupt.edu.cn/hls/cctv7.m3u8
-#EXTINF:-1 tvg-id="9" tvg-name="CCTV8" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="央视",CCTV-8电视剧
-http://ivi.bupt.edu.cn/hls/cctv8hd.m3u8
-#EXTINF:-1 tvg-id="10" tvg-name="CCTV9" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="央视",CCTV-9纪录
-http://ivi.bupt.edu.cn/hls/cctv9hd.m3u8
-#EXTINF:-1 tvg-id="11" tvg-name="CCTV10" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="央视",CCTV-10科教
-http://ivi.bupt.edu.cn/hls/cctv10.m3u8
-#EXTINF:-1 tvg-id="12" tvg-name="CCTV11" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="央视",CCTV-11戏曲
-http://ivi.bupt.edu.cn/hls/cctv11.m3u8
-#EXTINF:-1 tvg-id="13" tvg-name="CCTV12" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="央视",CCTV-12社会与法
-http://ivi.bupt.edu.cn/hls/cctv12.m3u8
-#EXTINF:-1 tvg-id="14" tvg-name="CCTV13" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png" group-title="央视",CCTV-13新闻
-https://cctvtxyh5ca.liveplay.myqcloud.com/live/cctv13_2/index.m3u8
-#EXTINF:-1 tvg-id="15" tvg-name="CCTV14" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="央视",CCTV-14少儿
-https://cctvtxyh5ca.liveplay.myqcloud.com/live/cctvchild_2/index.m3u8
-#EXTINF:-1 tvg-id="16" tvg-name="CCTV15" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="央视",CCTV-15音乐
-https://cctvtxyh5ca.liveplay.myqcloud.com/live/cctv15_2/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="央视",CCTV-16NEWS
-http://ivi.bupt.edu.cn/hls/cctv16.m3u8
-#EXTINF:-1 tvg-id="17" tvg-name="CCTV17" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="央视",CCTV-17农业农村
-http://ivi.bupt.edu.cn/hls/cctv17hd.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="CGTN" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/cgtn.png" group-title="央视",CGTN高清
-http://ivi.bupt.edu.cn/hls/cgtnhd.m3u8
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 tvg-id="1" tvg-name="CCTV1" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="央视频道",CCTV1
-http://111.12.102.68:6610/PLTV/77777777/224/3221225769/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视频道",CCTV2
-http://111.12.102.68:6610/PLTV/77777777/224/3221225676/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="3" tvg-name="CCTV3" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="央视频道",CCTV3
-http://111.12.102.68:6610/PLTV/77777777/224/3221225713/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="4" tvg-name="CCTV4" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="央视频道",CCTV4
-http://111.12.102.68:6610/PLTV/77777777/224/3221225775/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="5" tvg-name="CCTV5" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="央视频道",CCTV5
-http://111.12.102.68:6610/PLTV/77777777/224/3221225680/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="6" tvg-name="CCTV5+" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="央视频道",CCTV5+
-http://111.12.102.68:6610/PLTV/77777777/224/3221225621/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="7" tvg-name="CCTV6" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="央视频道",CCTV6
-http://111.12.102.68:6610/PLTV/77777777/224/3221225683/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="8" tvg-name="CCTV7" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="央视频道",CCTV7
-http://111.12.102.68:6610/PLTV/77777777/224/3221225700/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="9" tvg-name="CCTV8" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="央视频道",CCTV8
-http://111.12.102.68:6610/PLTV/77777777/224/3221225630/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="10" tvg-name="CCTV9" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="央视频道",CCTV9
-http://111.12.102.68:6610/PLTV/77777777/224/3221225633/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="11" tvg-name="CCTV10" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="央视频道",CCTV10
-http://111.12.102.68:6610/PLTV/77777777/224/3221225704/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="12" tvg-name="CCTV11" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="央视频道",CCTV11
-http://111.12.102.68:6610/PLTV/77777777/224/3221225739/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="13" tvg-name="CCTV12" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="央视频道",CCTV12
-http://111.12.102.68:6610/PLTV/77777777/224/3221225670/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="14" tvg-name="CCTV13" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png" group-title="央视频道",CCTV13
-http://111.12.102.68:6610/PLTV/77777777/224/3221225787/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="15" tvg-name="CCTV14" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="央视频道",CCTV14
-http://111.12.102.68:6610/PLTV/77777777/224/3221225673/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="16" tvg-name="CCTV15" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="央视频道",CCTV15
-http://111.12.102.68:6610/PLTV/77777777/224/3221225830/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="17" tvg-name="CCTV17" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="央视频道",CCTV17
-http://111.12.102.68:6610/PLTV/77777777/224/3221225833/index.m3u8?IASHttpSessionId=OTT
-
-
-
-
-#EXTINF:-1 tvg-id="30" tvg-name="北京卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="卫视",北京卫视高清
-http://ivi.bupt.edu.cn/hls/btv1hd.m3u8
-#EXTINF:-1 tvg-id="1873" tvg-name="BTV文艺" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV文艺.png" group-title="卫视",北京文艺高清
-http://ivi.bupt.edu.cn/hls/btv2hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="卫视",北京体育高清
-http://ivi.bupt.edu.cn/hls/btv6hd.m3u8
-#EXTINF:-1 tvg-id="1872" tvg-name="北京纪实" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijingjishi.png" group-title="卫视",北京冬奥纪实高清
-http://ivi.bupt.edu.cn/hls/btv11hd.m3u8
-#EXTINF:-1 tvg-id="1874" tvg-name="BTV科教" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV科教.png" group-title="卫视",北京科教
-http://ivi.bupt.edu.cn/hls/btv3.m3u8
-#EXTINF:-1 tvg-id="1875" tvg-name="BTV影视" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV影视.png" group-title="卫视",北京影视
-http://ivi.bupt.edu.cn/hls/btv4hd.m3u8
-#EXTINF:-1 tvg-id="1876" tvg-name="BTV财经" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV财经.png" group-title="卫视",北京财经
-http://ivi.bupt.edu.cn/hls/btv5.m3u8
-#EXTINF:-1 tvg-id="1878" tvg-name="BTV生活" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV生活.png" group-title="卫视",北京生活
-http://ivi.bupt.edu.cn/hls/btv7.m3u8
-#EXTINF:-1 tvg-id="1879" tvg-name="BTV青年" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV青年.png" group-title="卫视",北京青年
-http://ivi.bupt.edu.cn/hls/btv8.m3u8
-#EXTINF:-1 tvg-id="1880" tvg-name="BTV新闻" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV新闻.png" group-title="卫视",北京新闻
-http://ivi.bupt.edu.cn/hls/btv9hd.m3u8
-#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/kaku.png" group-title="卫视",北京卡酷少儿
-http://ivi.bupt.edu.cn/hls/btv10.m3u8
-#EXTINF:-1 tvg-id="27" tvg-name="湖南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="卫视",湖南卫视高清
-http://ivi.bupt.edu.cn/hls/hunanhd.m3u8
-#EXTINF:-1 tvg-id="28" tvg-name="浙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="卫视",浙江卫视高清
-http://ivi.bupt.edu.cn/hls/zjhd.m3u8
-#EXTINF:-1 tvg-id="29" tvg-name="江苏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="卫视",江苏卫视高清
-http://ivi.bupt.edu.cn/hls/jshd.m3u8
-#EXTINF:-1 tvg-id="31" tvg-name="东方卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="卫视",东方卫视高清
-http://ivi.bupt.edu.cn/hls/dfhd.m3u8
-#EXTINF:-1 tvg-id="32" tvg-name="安徽卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="卫视",安徽卫视高清
-http://ivi.bupt.edu.cn/hls/ahhd.m3u8
-#EXTINF:-1 tvg-id="46" tvg-name="黑龙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png" group-title="卫视",黑龙江卫视高清
-http://ivi.bupt.edu.cn/hls/hljhd.m3u8
-#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视",辽宁卫视高清
-http://ivi.bupt.edu.cn/hls/lnhd.m3u8
-#EXTINF:-1 tvg-id="34" tvg-name="深圳卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="卫视",深圳卫视高清
-http://ivi.bupt.edu.cn/hls/szhd.m3u8
-#EXTINF:-1 tvg-id="33" tvg-name="广东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="卫视",广东卫视高清
-http://ivi.bupt.edu.cn/hls/gdhd.m3u8
-#EXTINF:-1 tvg-id="39" tvg-name="天津卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="卫视",天津卫视高清
-http://ivi.bupt.edu.cn/hls/tjhd.m3u8
-#EXTINF:-1 tvg-id="48" tvg-name="湖北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="卫视",湖北卫视高清
-http://ivi.bupt.edu.cn/hls/hbhd.m3u8
-#EXTINF:-1 tvg-id="38" tvg-name="山东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="卫视",山东卫视高清
-http://ivi.bupt.edu.cn/hls/sdhd.m3u8
-#EXTINF:-1 tvg-id="40" tvg-name="重庆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="卫视",重庆卫视高清
-http://ivi.bupt.edu.cn/hls/cqhd.m3u8
-#EXTINF:-1 tvg-id="47" tvg-name="河南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/henan.png" group-title="卫视",河南卫视
-http://ivi.bupt.edu.cn/hls/hntv.m3u8
-#EXTINF:-1 tvg-id="55" tvg-name="陕西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi.png" group-title="卫视",陕西卫视
-http://ivi.bupt.edu.cn/hls/sxtv.m3u8
-#EXTINF:-1 tvg-id="51" tvg-name="吉林卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jilin.png" group-title="卫视",吉林卫视
-http://ivi.bupt.edu.cn/hls/jltv.m3u8
-#EXTINF:-1 tvg-id="43" tvg-name="广西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangxi.png" group-title="卫视",广西卫视
-http://ivi.bupt.edu.cn/hls/gxtv.m3u8
-#EXTINF:-1 tvg-id="45" tvg-name="河北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hebei.png" group-title="卫视",河北卫视
-http://ivi.bupt.edu.cn/hls/hebtv.m3u8
-#EXTINF:-1 tvg-id="71" tvg-name="西藏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xizang.png" group-title="卫视",西藏卫视
-http://ivi.bupt.edu.cn/hls/xztv.m3u8
-#EXTINF:-1 tvg-id="52" tvg-name="内蒙古卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/neimeng.png" group-title="卫视",内蒙古卫视
-http://ivi.bupt.edu.cn/hls/nmtv.m3u8
-#EXTINF:-1 tvg-id="59" tvg-name="青海卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/qinghai.png" group-title="卫视",青海卫视
-http://ivi.bupt.edu.cn/hls/qhtv.m3u8
-#EXTINF:-1 tvg-id="56" tvg-name="四川卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="卫视",四川卫视
-http://ivi.bupt.edu.cn/hls/sctv.m3u8
-#EXTINF:-1 tvg-id="54" tvg-name="山西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi_.png" group-title="卫视",山西卫视
-http://ivi.bupt.edu.cn/hls/sxrtv.m3u8
-#EXTINF:-1 tvg-id="68" tvg-name="厦门卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xiamen.png" group-title="卫视",厦门卫视
-http://ivi.bupt.edu.cn/hls/xmtv.m3u8
-#EXTINF:-1 tvg-id="57" tvg-name="新疆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xinjiang.png" group-title="卫视",新疆卫视
-http://ivi.bupt.edu.cn/hls/xjtv.m3u8
-#EXTINF:-1 tvg-id="58" tvg-name="云南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png" group-title="卫视",云南卫视
-http://ivi.bupt.edu.cn/hls/yntv.m3u8
-#EXTINF:-1 tvg-id="50" tvg-name="江西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="卫视",江西卫视
-http://ivi.bupt.edu.cn/hls/jxtv.m3u8
-#EXTINF:-1 tvg-id="41" tvg-name="东南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png" group-title="卫视",东南卫视
-http://ivi.bupt.edu.cn/hls/dntv.m3u8
-#EXTINF:-1 tvg-id="44" tvg-name="贵州卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="卫视",贵州卫视
-http://ivi.bupt.edu.cn/hls/gztv.m3u8
-#EXTINF:-1 tvg-id="53" tvg-name="宁夏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/ningxia.png" group-title="卫视",宁夏卫视
-http://ivi.bupt.edu.cn/hls/nxtv.m3u8
-#EXTINF:-1 tvg-id="42" tvg-name="甘肃卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/gansu.png" group-title="卫视",甘肃卫视
-http://ivi.bupt.edu.cn/hls/gstv.m3u8
-#EXTINF:-1 tvg-id="61" tvg-name="兵团卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/bingtuan.png" group-title="卫视",兵团卫视
-http://ivi.bupt.edu.cn/hls/bttv.m3u8
-#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/lvyou.png" group-title="卫视",旅游卫视
-http://ivi.bupt.edu.cn/hls/lytv.m3u8
-#EXTINF:-1 tvg-id="6241" tvg-name="CHC高清电影" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CHC3.jpg" group-title="卫视",CHC高清电影
-http://ivi.bupt.edu.cn/hls/chchd.m3u8
-
-
-#EXTM3U
-#EXTINF:-1 tvg-id="32" tvg-name="安徽卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="卫视频道",安徽卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225671/index.m3u8?
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="卫视频道",北京冬奥蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225667/index.m3u8?
-#EXTINF:-1 tvg-id="30" tvg-name="北京卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="卫视频道",北京卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225651/index.m3u8?
-#EXTINF:-1 tvg-id="30" tvg-name="北京卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="卫视频道",北京卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225664/index.m3u8?
-#EXTINF:-1 tvg-id="40" tvg-name="重庆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="卫视频道",重庆卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225745/index.m3u8?
-#EXTINF:-1 tvg-id="31" tvg-name="东方卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="卫视频道",东方卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225718/index.m3u8?
-#EXTINF:-1 tvg-id="41" tvg-name="东南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png" group-title="卫视频道",东南卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225696/index.m3u8?
-#EXTINF:-1 tvg-id="33" tvg-name="广东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="卫视频道",广东卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225666/index.m3u8?
-#EXTINF:-1 tvg-id="48" tvg-name="湖北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="卫视频道",湖北卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225689/index.m3u8?
-#EXTINF:-1 tvg-id="48" tvg-name="湖北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="卫视频道",湖北卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225721/index.m3u8?
-#EXTINF:-1 tvg-id="27" tvg-name="湖南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="卫视频道",湖南卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225692/index.m3u8?
-#EXTINF:-1 tvg-id="50" tvg-name="江西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="卫视频道",江西卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225669/index.m3u8?
-#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视频道",辽宁卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225639/index.m3u8?
-#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视频道",辽宁卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225779/index.m3u8?
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="卫视频道",龙江卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225686/index.m3u8?
-#EXTINF:-1 tvg-id="38" tvg-name="山东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="卫视频道",山东卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225642/index.m3u8?
-#EXTINF:-1 tvg-id="38" tvg-name="山东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="卫视频道",山东卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225672/index.m3u8?
-#EXTINF:-1 tvg-id="34" tvg-name="深圳卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="卫视频道",深圳卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225691/index.m3u8?
-#EXTINF:-1 tvg-id="39" tvg-name="天津卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="卫视频道",天津卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225675/index.m3u8?
-#EXTINF:-1 tvg-id="28" tvg-name="浙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="卫视频道",浙江卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225695/index.m3u8?
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="台湾",8TV
-http://23.237.61.18:61980/myplay/c_58006/index.m3u8?key=dHXAEwmIeKKNtZZSGKTA_w&amp;expires=1619753055
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="台湾",爱奇艺
-http://23.237.61.18:61980/myplay/ml2_886/index.m3u8?key=vAzG2-vOn2TPIFGuZpj28g&amp;expires=1619753123
-
-
-
-
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/fenghuangzhongwen.png" group-title="香港",\"凤凰中文,\"
-http://223.110.235.3/ott.js.chinamobile.com/PLTV/3/224/3221228057/index.m3u8
-#EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/fenghuangzixun.png" group-title="香港",\"凤凰资讯,\"
-http://223.110.235.13/ott.js.chinamobile.com/PLTV/3/224/3221228098/index.m3u8
-#EXTINF:-1 tvg-id="143" tvg-name="凤凰香港" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/fenghuangxianggang.png" group-title="香港",\"凤凰香港,\"
-http://223.110.236.2/ott.js.chinamobile.com/PLTV/3/224/3221228060/index.m3u8
-
-#EXTM3U
-#EXTINF:-1 group-title="香港",澳視衛星[1280*720]
-http://61.244.22.4/ch3/ch3.live/index.m3u8
-#EXTINF:-1 group-title="香港",有線新聞台[1280*720]
-http://93.190.139.36:8278/streams/d/hkcnews_twn/playlist.m3u8
-#EXTINF:-1 group-title="香港",RTHK31[1280*720]
-https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/index_2052_av-b.m3u8
-#EXTINF:-1 group-title="香港",RTHK32[853*480]
-https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/index_1080_av-b.m3u8
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",日テレh
-http://203.162.235.41:16905
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",BS 朝日h
-http://203.162.235.41:16914
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",BS 东京h
-http://203.162.235.41:16915
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",BS 日テレh
-http://203.162.235.41:16912
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",BS TBSh
-http://203.162.235.41:16913
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",BSフジh
-http://203.162.235.41:16911
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",BSプレミアム;h
-http://203.162.235.41:16910
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",TBSテレビh
-http://203.162.235.41:16907
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",WOWOW シネマh
-http://203.162.235.41:16916
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",テレビ朝日h
-http://203.162.235.41:16906
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",テレビ东京h
-http://203.162.235.41:16908
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="日本",フジテレビh
-http://203.162.235.41:16904
-
-
-
-
-
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",纯享4K
-http://111.12.102.68:6610/PLTV/77777777/224/3221225726/index.m3u8?
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",黑莓电竞
-http://111.12.102.68:6610/PLTV/77777777/224/3221225760/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",黑莓电影
-http://111.12.102.68:6610/PLTV/77777777/224/3221225740/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="1988" tvg-name="上海纪实" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanghaijishi.png" group-title="轮播频道",上海纪实人文
-http://111.12.102.68:6610/PLTV/77777777/224/3221225688/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV爱情喜剧
-http://111.12.102.68:6610/PLTV/77777777/224/3221225698/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV潮妈辣婆
-http://111.12.102.68:6610/PLTV/77777777/224/3221225709/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV动作电影
-http://111.12.102.68:6610/PLTV/77777777/224/3221225703/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV古装剧场
-http://111.12.102.68:6610/PLTV/77777777/224/3221225706/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV家庭剧场
-http://111.12.102.68:6610/PLTV/77777777/224/3221225743/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV金牌综艺
-http://111.12.102.68:6610/PLTV/77777777/224/3221225755/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV精品大剧
-http://111.12.102.68:6610/PLTV/77777777/224/3221225737/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV精品纪录
-http://111.12.102.68:6610/PLTV/77777777/224/3221225681/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV精品体育
-http://111.12.102.68:6610/PLTV/77777777/224/3221225724/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV军旅剧场
-http://111.12.102.68:6610/PLTV/77777777/224/3221225727/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV军事评论
-http://111.12.102.68:6610/PLTV/77777777/224/3221225749/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV农业致富
-http://111.12.102.68:6610/PLTV/77777777/224/3221225687/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV武搏世界
-http://111.12.102.68:6610/PLTV/77777777/224/3221225758/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV炫舞未来
-http://111.12.102.68:6610/PLTV/77777777/224/3221225728/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV怡伴健康
-http://111.12.102.68:6610/PLTV/77777777/224/3221225684/index.m3u8?IASHttpSessionId=OTT
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="轮播频道",NewTV中国功夫
-http://111.12.102.68:6610/PLTV/77777777/224/3221225690/index.m3u8?IASHttpSessionId=OTT
-
-
-#EXTM3U
-#EXTINF:-1 group-title="轮播频道",爱电竞
-http://101.71.255.229:6610/zjhs/2/10110/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱动漫
-http://101.71.255.229:6610/zjhs/2/10107/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱都市
-http://101.71.255.229:6610/zjhs/2/10111/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱解密
-http://101.71.255.229:6610/zjhs/2/10109/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱军武
-http://101.71.255.229:6610/zjhs/2/10119/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱科幻
-http://101.71.255.229:6610/zjhs/2/10113/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱浪漫
-http://101.71.255.229:6610/zjhs/2/10115/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱历史
-http://101.71.255.229:6610/zjhs/2/10120/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱奇谈
-http://101.71.255.229:6610/zjhs/2/10103/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱时尚
-http://101.71.255.229:6610/zjhs/2/10118/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱世界
-http://101.71.255.229:6610/zjhs/2/10121/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱玩具
-http://101.71.255.229:6610/zjhs/2/10117/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱喜剧
-http://101.71.255.229:6610/zjhs/2/10105/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱悬疑
-http://101.71.255.229:6610/zjhs/2/10104/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",爱院线
-http://101.71.255.229:6610/zjhs/2/10116/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",百视通动漫1ⓗ
-http://101.71.255.229:6610/zjhs/2/10043/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",上海卫视ⓗ
-http://101.71.255.229:6610/zjhs/2/10139/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-#EXTINF:-1 group-title="轮播频道",Hot欧美影院ⓗ
-http://101.71.255.229:6610/zjhs/2/10037/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
-
-
-
-#EXTM3U
-#EXTINF:-1 group-title="轮播频道",爱电竞
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230029/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱电竞
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230029/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱谍战
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230092/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱谍战
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230092/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱动漫
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230136/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱都市
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230104/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱怀旧
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230049/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱家庭
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230118/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱家庭
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230118/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱江湖
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230074/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱江湖
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230074/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱解密
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230080/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱经典
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230101/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱经典
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230101/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱军武
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230083/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱军武
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230083/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱科幻
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230025/01.m3u8?fmt=ts2hls
-#EXTINF:-1 group-title="轮播频道",爱科学
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230106/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱科学
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230106/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱浪漫
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230005/01.m3u8?fmt=ts2hls
-#EXTINF:-1 group-title="轮播频道",爱历史
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230100/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱历史
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230100/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱猎奇
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230097/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱猎奇
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230097/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱旅行
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230052/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱美食
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230115/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱美食
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230115/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱奇谈
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230023/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱奇谈
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230023/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱青春
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230130/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱赛车
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230032/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱赛车
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230032/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱时尚
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230109/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱世界
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230046/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱世界
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230046/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱探索
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230112/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱体育
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230034/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱体育
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230103/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱体育
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230034/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱玩具
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230026/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱喜剧
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230022/01.m3u8?fmt=ts2hls
-#EXTINF:-1 group-title="轮播频道",爱悬疑
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230098/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱幼教
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230086/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱娱乐
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230077/1.m3u8
-#EXTINF:-1 group-title="轮播频道",爱娱乐
-http://39.134.176.167/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230077/index.m3u8
-#EXTINF:-1 group-title="轮播频道",爱院线
-http://39.134.176.159/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230019/01.m3u8?fmt=ts2hls
-
-
-
-
-
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 group-title="111.12.102.68",爱情喜剧FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225698/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",安徽卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225671/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",北京冬奥蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225667/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",北京卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225651/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",北京卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225664/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",潮妈辣婆FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225709/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",重庆卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225745/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",纯享4K
-http://111.12.102.68:6610/PLTV/77777777/224/3221225726/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",东方卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225682/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",东方卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225718/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",东南卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225696/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",动作电影FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225703/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",古装剧场FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225706/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",广东卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225666/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",黑莓电影FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225740/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",湖北卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225689/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",湖北卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225721/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",湖南卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225692/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",湖南卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225719/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",家庭剧场FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225743/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",江苏卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225636/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",江西卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225669/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",金牌综艺FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225755/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",惊悚悬疑FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225746/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",精品大剧FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225737/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",精品记录FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225681/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",精品体育FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225724/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",军旅剧场FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225727/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",军事评论FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225749/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",辽宁卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225639/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",辽宁卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225779/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",龙江卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225686/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",农业致富FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225687/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",山东卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225642/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",山东卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225672/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",深圳卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225691/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",天津卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225675/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",武博世界FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225758/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",炫舞未来FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225728/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",怡伴健康FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225684/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",浙江卫视蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225695/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",中国功夫FHD
-http://111.12.102.68:6610/PLTV/77777777/224/3221225690/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-10蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225624/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-10蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225704/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-11蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225739/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-11蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225750/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-12蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225645/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-12蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225670/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-13蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225742/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-14蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225648/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-14蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225673/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-15蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225693/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-15蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225830/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-17蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225513/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-17蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225766/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-17蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225833/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-1蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225674/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-1蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225772/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-2蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225657/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-2蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225676/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-3蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225677/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-3蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225713/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-4蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225753/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-4蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225761/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-4蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225775/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-5+蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225621/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-5+蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225712/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-5蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225516/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-6蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225715/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-7蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225627/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-7蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225700/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-8蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225630/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-9蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225633/index.m3u8?
-#EXTINF:-1 group-title="111.12.102.68",CCTV-9蓝光
-http://111.12.102.68:6610/PLTV/77777777/224/3221225663/index.m3u8?
-
-
-
-
-#EXTM3U
-#EXTINF:-1 tvg-id="1" tvg-name="CCTV1" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="邮电大学",CCTV1 
-http://ivi.bupt.edu.cn/hls/cctv1hd.m3u8
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="邮电大学",CCTV2 
-http://ivi.bupt.edu.cn/hls/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="4" tvg-name="CCTV4" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="邮电大学",CCTV4 
-http://ivi.bupt.edu.cn/hls/cctv4hd.m3u8
-#EXTINF:-1 tvg-id="5" tvg-name="CCTV5" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="邮电大学",CCTV5 
-http://ivi.bupt.edu.cn/hls/cctv5phd.m3u8
-#EXTINF:-1 tvg-id="7" tvg-name="CCTV6" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="邮电大学",CCTV6 
-http://ivi.bupt.edu.cn/hls/cctv6hd.m3u8
-#EXTINF:-1 tvg-id="8" tvg-name="CCTV7" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="邮电大学",CCTV7 
-http://ivi.bupt.edu.cn/hls/cctv7.m3u8
-#EXTINF:-1 tvg-id="9" tvg-name="CCTV8" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="邮电大学",CCTV8 
-http://ivi.bupt.edu.cn/hls/cctv8hd.m3u8
-#EXTINF:-1 tvg-id="10" tvg-name="CCTV9" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="邮电大学",CCTV9 
-http://ivi.bupt.edu.cn/hls/cctv9hd.m3u8
-#EXTINF:-1 tvg-id="11" tvg-name="CCTV10" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="邮电大学",CCTV10 
-http://ivi.bupt.edu.cn/hls/cctv10.m3u8
-#EXTINF:-1 tvg-id="12" tvg-name="CCTV11" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="邮电大学",CCTV11 
-http://ivi.bupt.edu.cn/hls/cctv11.m3u8
-#EXTINF:-1 tvg-id="13" tvg-name="CCTV12" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="邮电大学",CCTV12 
-http://ivi.bupt.edu.cn/hls/cctv12.m3u8
-#EXTINF:-1 tvg-id="14" tvg-name="CCTV13" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png" group-title="邮电大学",CCTV13 
-rtmp://ivi.bupt.edu.cn/livetv/cctv13hd
-#EXTINF:-1 tvg-id="16" tvg-name="CCTV15" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="邮电大学",CCTV15 
-http://ivi.bupt.edu.cn/hls/cctv15.m3u8
-#EXTINF:-1 tvg-id="17" tvg-name="CCTV17" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="邮电大学",CCTV17 
-http://ivi.bupt.edu.cn/hls/cctv17hd.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="CGTN" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/cgtn.png" group-title="邮电大学",CGTN 
-http://ivi.bupt.edu.cn/hls/cgtnhd.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="CGTN" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/cgtn.png" group-title="邮电大学",CGTN纪录 
-http://ivi.bupt.edu.cn/hls/cgtndochd.m3u8
-#EXTINF:-1 tvg-id="6241" tvg-name="CHC高清电影" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CHC3.jpg" group-title="邮电大学",CHC高清电影 
-http://ivi.bupt.edu.cn/hls/chchd.m3u8
-#EXTINF:-1 tvg-id="1876" tvg-name="BTV财经" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV财经.png" group-title="邮电大学",北京财经 
-http://ivi.bupt.edu.cn/hls/btv5.m3u8
-#EXTINF:-1 tvg-id="1872" tvg-name="北京纪实" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijingjishi.png" group-title="邮电大学",北京冬奥纪实 
-http://ivi.bupt.edu.cn/hls/btv11hd.m3u8
-#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/kaku.png" group-title="邮电大学",北京卡酷少儿 
-rtmp://ivi.bupt.edu.cn/livetv/btv10hd
-#EXTINF:-1 tvg-id="1874" tvg-name="BTV科教" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV科教.png" group-title="邮电大学",北京科教 
-http://ivi.bupt.edu.cn/hls/btv3.m3u8
-#EXTINF:-1 tvg-id="1879" tvg-name="BTV青年" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV青年.png" group-title="邮电大学",北京青年 
-http://ivi.bupt.edu.cn/hls/btv8.m3u8
-#EXTINF:-1 tvg-id="1878" tvg-name="BTV生活" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV生活.png" group-title="邮电大学",北京生活 
-http://ivi.bupt.edu.cn/hls/btv7.m3u8
-#EXTINF:-1 tvg-id="30" tvg-name="北京卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="邮电大学",北京卫视 
-http://ivi.bupt.edu.cn/hls/btv1hd.m3u8
-#EXTINF:-1 tvg-id="1873" tvg-name="BTV文艺" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV文艺.png" group-title="邮电大学",北京文艺 
-http://ivi.bupt.edu.cn/hls/btv2hd.m3u8
-#EXTINF:-1 tvg-id="1880" tvg-name="BTV新闻" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV新闻.png" group-title="邮电大学",北京新闻 
-http://ivi.bupt.edu.cn/hls/btv9hd.m3u8
-#EXTINF:-1 tvg-id="1875" tvg-name="BTV影视" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV影视.png" group-title="邮电大学",北京影视 
-http://ivi.bupt.edu.cn/hls/btv4hd.m3u8
-#EXTINF:-1 tvg-id="32" tvg-name="安徽卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="邮电大学",安徽卫视 
-http://ivi.bupt.edu.cn/hls/ahhd.m3u8
-#EXTINF:-1 tvg-id="32" tvg-name="安徽卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="邮电大学",安徽卫视 
-http://ivi.bupt.edu.cn/hls/ahtv.m3u8
-#EXTINF:-1 tvg-id="61" tvg-name="兵团卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/bingtuan.png" group-title="邮电大学",兵团卫视 
-http://ivi.bupt.edu.cn/hls/bttv.m3u8
-#EXTINF:-1 tvg-id="40" tvg-name="重庆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="邮电大学",重庆卫视 
-http://ivi.bupt.edu.cn/hls/cqhd.m3u8
-#EXTINF:-1 tvg-id="31" tvg-name="东方卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="邮电大学",东方卫视 
-http://ivi.bupt.edu.cn/hls/dfhd.m3u8
-#EXTINF:-1 tvg-id="41" tvg-name="东南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png" group-title="邮电大学",东南卫视 
-http://ivi.bupt.edu.cn/hls/dnhd.m3u8
-#EXTINF:-1 tvg-id="33" tvg-name="广东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="邮电大学",广东卫视 
-http://ivi.bupt.edu.cn/hls/gdhd.m3u8
-#EXTINF:-1 tvg-id="44" tvg-name="贵州卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="邮电大学",贵州卫视 
-http://ivi.bupt.edu.cn/hls/gzhd.m3u8
-#EXTINF:-1 tvg-id="72" tvg-name="三沙卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sansha.png" group-title="邮电大学",海南三沙卫视 
-http://ivi.bupt.edu.cn/hls/sstv.m3u8
-#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/lvyou.png" group-title="邮电大学",海南卫视 
-http://ivi.bupt.edu.cn/hls/lyhd.m3u8
-#EXTINF:-1 tvg-id="45" tvg-name="河北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hebei.png" group-title="邮电大学",河北卫视 
-http://ivi.bupt.edu.cn/hls/hebhd.m3u8
-#EXTINF:-1 tvg-id="47" tvg-name="河南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/henan.png" group-title="邮电大学",河南卫视 
-http://ivi.bupt.edu.cn/hls/hnhd.m3u8
-#EXTINF:-1 tvg-id="46" tvg-name="黑龙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png" group-title="邮电大学",黑龙江卫视 
-http://ivi.bupt.edu.cn/hls/hljhd.m3u8
-#EXTINF:-1 tvg-id="48" tvg-name="湖北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="邮电大学",湖北卫视 
-http://ivi.bupt.edu.cn/hls/hbhd.m3u8
-#EXTINF:-1 tvg-id="2025" tvg-name="金鹰纪实" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jinyingjishi.png" group-title="邮电大学",湖南金鹰纪实 
-http://ivi.bupt.edu.cn/hls/gedocu.m3u8
-#EXTINF:-1 tvg-id="27" tvg-name="湖南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="邮电大学",湖南卫视 
-http://ivi.bupt.edu.cn/hls/hunanhd.m3u8
-#EXTINF:-1 tvg-id="51" tvg-name="吉林卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jilin.png" group-title="邮电大学",吉林卫视 
-http://ivi.bupt.edu.cn/hls/jlhd.m3u8
-#EXTINF:-1 tvg-id="63" tvg-name="延边卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/YANBIAN1.png" group-title="邮电大学",吉林延边卫视
-http://ivi.bupt.edu.cn/hls/ybtv.m3u8
-#EXTINF:-1 tvg-id="29" tvg-name="江苏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="邮电大学",江苏卫视 
-http://ivi.bupt.edu.cn/hls/jshd.m3u8
-#EXTINF:-1 tvg-id="50" tvg-name="江西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="邮电大学",江西卫视 
-http://ivi.bupt.edu.cn/hls/jxhd.m3u8
-#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="邮电大学",辽宁卫视 
-http://ivi.bupt.edu.cn/hls/lnhd.m3u8
-#EXTINF:-1 tvg-id="52" tvg-name="内蒙古卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/neimeng.png" group-title="邮电大学",内蒙古卫视 
-http://ivi.bupt.edu.cn/hls/nmtv.m3u8
-#EXTINF:-1 tvg-id="53" tvg-name="宁夏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/ningxia.png" group-title="邮电大学",宁夏卫视 
-http://ivi.bupt.edu.cn/hls/nxtv.m3u8
-#EXTINF:-1 tvg-id="59" tvg-name="青海卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/qinghai.png" group-title="邮电大学",青海卫视 
-http://ivi.bupt.edu.cn/hls/qhtv.m3u8
-#EXTINF:-1 tvg-id="68" tvg-name="厦门卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xiamen.png" group-title="邮电大学",厦门卫视 
-http://ivi.bupt.edu.cn/hls/xmtv.m3u8
-#EXTINF:-1 tvg-id="38" tvg-name="山东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="邮电大学",山东卫视 
-http://ivi.bupt.edu.cn/hls/sdtv.m3u8
-#EXTINF:-1 tvg-id="55" tvg-name="陕西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi.png" group-title="邮电大学",陕西卫视 
-http://ivi.bupt.edu.cn/hls/sxtv.m3u8
-#EXTINF:-1 tvg-id="1988" tvg-name="上海纪实" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanghaijishi.png" group-title="邮电大学",上海纪实人文 
-http://ivi.bupt.edu.cn/hls/docuchina.m3u8
-#EXTINF:-1 tvg-id="34" tvg-name="深圳卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="邮电大学",深圳卫视 
-http://ivi.bupt.edu.cn/hls/szhd.m3u8
-#EXTINF:-1 tvg-id="56" tvg-name="四川卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="邮电大学",四川卫视 
-http://ivi.bupt.edu.cn/hls/schd.m3u8
-#EXTINF:-1 tvg-id="39" tvg-name="天津卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="邮电大学",天津卫视 
-http://ivi.bupt.edu.cn/hls/tjhd.m3u8
-#EXTINF:-1 tvg-id="57" tvg-name="新疆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xinjiang.png" group-title="邮电大学",新疆卫视 
-http://ivi.bupt.edu.cn/hls/xjtv.m3u8
-#EXTINF:-1 tvg-id="58" tvg-name="云南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png" group-title="邮电大学",云南卫视 
-http://ivi.bupt.edu.cn/hls/yntv.m3u8
-#EXTINF:-1 tvg-id="73" tvg-name="中国教育1台" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/中国教育1台.png" group-title="邮电大学",中国教育1 
-http://ivi.bupt.edu.cn/hls/cetv1hd.m3u8
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 group-title="flv3948069e",TVB·翡翠台
-https://flv3948069e.live.126.net/live/1ed883e01157e4940c3e665fd6c5276d.flv
-#EXTINF:-1 group-title="flv3948069e",TVB·明珠台
-https://flv3948069e.live.126.net/live/c59386e7f9f98b89fad7fadb3d257b00.flv
-#EXTINF:-1 group-title="flv3948069e",TVB·新闻台
-https://flv3948069e.live.126.net/live/53b0ffb3e4f2c002e382fd713a0900df.flv
-#EXTINF:-1 group-title="flv3948069e",TVB·财经台
-https://flv3948069e.live.126.net/live/fb6954a77658079fa39298eb62f51a57.flv
-#EXTINF:-1 group-title="flv3948069e",有线新闻
-https://flv3948069e.live.126.net/live/5827fd0968834f5111c2fe47c85798bd.flv
-#EXTINF:-1 group-title="flv3948069e",有线18台
-https://flv3948069e.live.126.net/live/c4f3e745ec2b1fa45890bf1269d8caa9.flv
-#EXTINF:-1 group-title="flv3948069e",港视32台
-https://flv3948069e.live.126.net/live/bb1070c0c64a2559c27bef088c3eca2b.flv
-#EXTINF:-1 group-title="flv3948069e",NOW·新闻台
-https://flv3948069e.live.126.net/live/b0654d126b47397b7eeba9102740b618.flv
-#EXTINF:-1 group-title="flv3948069e",VIU·综合
-https://flv3948069e.live.126.net/live/72c6ca4c97c712321b4df4406c16bb06.flv
-#EXTINF:-1 group-title="flv3948069e",开放电视
-https://flv3948069e.live.126.net/live/d720d58d997c4a52bc091220d5e927d5.flv
-#EXTINF:-1 group-title="flv3948069e",中视
-https://flv3948069e.live.126.net/live/e5c454dfc8396abbee9cf95233a87550.flv
-#EXTINF:-1 group-title="flv3948069e",华视
-https://flv3948069e.live.126.net/live/fcd08f2576981869e5619c96794c7d5e.flv
-#EXTINF:-1 group-title="flv3948069e",台视
-https://flv3948069e.live.126.net/live/333c7c4098a757c9d6e5f5905b9300a9.flv
-#EXTINF:-1 group-title="flv3948069e",民视
-https://flv3948069e.live.126.net/live/e42913845e8a6062b6e8a1b9665f9339.flv
-#EXTINF:-1 group-title="flv3948069e",TVBS·欢乐台
-https://flv3948069e.live.126.net/live/5adbd97646d66fe47398637ba36f7cd1.flv
-#EXTINF:-1 group-title="flv3948069e",TVBS·新闻台
-https://flv3948069e.live.126.net/live/8849e2f9923cddf296b470380c9d51ca.flv
-#EXTINF:-1 group-title="flv3948069e",中天新闻
-https://flv3948069e.live.126.net/live/1f51f4b9c57b3dee7d2fd16a84ff4471.flv
-#EXTINF:-1 group-title="flv3948069e",中视新闻
-https://flv3948069e.live.126.net/live/4855cadfaaaf3cdbf3d8f58ce54708b7.flv
-#EXTINF:-1 group-title="flv3948069e",纬来体育
-https://flv3948069e.live.126.net/live/4993d2c442f859b558cb8c580d0a1bce.flv
-#EXTINF:-1 group-title="flv3948069e",纬来育乐
-https://flv3948069e.live.126.net/live/4e28331da067fac1badda073e5f580b0.flv
-
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 group-title="210.210.155.35",AXN
-http://210.210.155.35:80/session/37ee409e-73b5-11e9-b657-a0899505893d/uq2663/h/h141/02.m3u8
-#EXTINF:-1 group-title="210.210.155.35",Blue Ant Entertainment (O
-http://210.210.155.35:80/session/676c25ba-724e-11e9-834b-8ac28bf32f5a/dr9445/h/h16/02.m3u8
-#EXTINF:-1 group-title="210.210.155.35",Blue Ant Extreme (Opt-1)
-http://210.210.155.35:80/session/7dade102-65b9-11e9-a2e4-c81f66f89318/dr9445/h/h15/02.m3u8
-#EXTINF:-1 group-title="210.210.155.35",Celestial Movies (Opt-2)
-http://210.210.155.35/qwr9ew/s/s33/02.m3u8
-#EXTINF:-1 group-title="210.210.155.35",CinemaWorld (Opt-2)
-http://210.210.155.35/uq2663/h/h04/02.m3u8
-#EXTINF:-1 group-title="210.210.155.35",Cinemax
-https://liveorigin01.hbogoasia.com:8443/origin/live/CINEMAX/index.m3u8?HBO
-#EXTINF:-1 group-title="210.210.155.35",DRAKOR TV
-http://iptv.zqstream.com/zqdrama-gen/tracks-v2a1/mono.m3u8?token=vQqPVtl-k0
-#EXTINF:-1 group-title="210.210.155.35",Dubai One
-http://dminnvll.cdn.mangomolo.com/dubaione/smil:dubaione.stream.smil/chunklist_b380000.m3u8
-#EXTINF:-1 group-title="210.210.155.35",FOX
-http://50.7.161.82:8278/streams/d/Foxhd/playlist.m3u8
-#EXTINF:-1 group-title="210.210.155.35",FOX Action Movies
-http://50.7.161.82:8278/streams/d/Foxactionhd/playlist.m3u8
-#EXTINF:-1 group-title="210.210.155.35",FOX Crime
-http://50.7.161.82:8278/streams/d/Foxcrime/playlist.m3u8
-#EXTINF:-1 group-title="210.210.155.35",FOX FAMILY MOVIES
-https://laos-tech-live.b-cdn.net/hd-foxfamily_720/index.m3u8
-#EXTINF:-1 group-title="210.210.155.35",FOX Life
-https://doofootball.livestream-cdn.com/iptv/hd-foxlife.stream/playlist.m3u8
-#EXTINF:-1 group-title="210.210.155.35",HBO
-https://liveorigin01.hbogoasia.com:8443/origin/live/HBO/index.m3u8?HBO
-#EXTINF:-1 group-title="210.210.155.35",HBO Family
-https://liveorigin01.hbogoasia.com:8443/origin/live/FAMILY/index.m3u8?HBO
-#EXTINF:-1 group-title="210.210.155.35",HBO Hits
-https://liveorigin01.hbogoasia.com:8443/origin/live/HITS/index.m3u8?HBO
-#EXTINF:-1 group-title="210.210.155.35",HBO INDIA
-http://ctgiptv.kitv.live:1935/live/test/test1/45.m3u8
-#EXTINF:-1 group-title="210.210.155.35",HBO Red
-https://liveorigin01.hbogoasia.com:8443/origin/live/RED/index.m3u8?HBO
-#EXTINF:-1 group-title="210.210.155.35",HBO Signature
-https://liveorigin01.hbogoasia.com:8443/origin/live/SIG/index.m3u8?HBO
-#EXTINF:-1 group-title="210.210.155.35",K Drama (Opt-1)
-http://210.210.155.35/session/315760d4-7c81-11e8-ba87-b82a72d63267/qwr9ew/s/s42/02.m3u8?fluxustv.m3u8
-#EXTINF:-1 group-title="210.210.155.35",K+
-http://210.210.155.35/uq2663/h/h08/02.m3u8
-#EXTINF:-1 group-title="210.210.155.35",KIX (Opt-2)
-http://210.210.155.35:80/session/46537a82-73b5-11e9-b184-bc13955efa7d/uq2663/h/h07/02.m3u8
-#EXTINF:-1 group-title="210.210.155.35",SINEMA INDONESIA
-http://103.55.39.182/~dusktil2/a.m3u8?q=sinemaindonesia
-#EXTINF:-1 group-title="210.210.155.35",Sony Gem
-http://45.126.83.51/uq2663/h/h19/02.m3u8
-#EXTINF:-1 group-title="210.210.155.35",SONY ONE
-http://210.210.155.35/session/c30d8c14-f1bc-11e8-89c0-aa35b2893d02/uq2663/h/h143/02.m3u8
-#EXTINF:-1 group-title="210.210.155.35",Thrill
-http://210.210.155.35/qwr9ew/s/s34/02.m3u8?fluxustv.m3u8
-#EXTINF:-1 group-title="210.210.155.35",Zee Bioskop
-http://210.210.155.35/qwr9ew/s/s32/02.m3u8?fluxustv.m3u8
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 group-title="51.79.225.14",八大第一台
-http://51.79.225.14:61980/myplay/cn_5_15001/index.m3u8?key=SBh_puIjMPqze3B5i7SRog&expires=1619752699
-#EXTINF:-1 group-title="51.79.225.14",八大戏剧台
-http://51.79.225.14:61980/myplay/cn_5_15003/index.m3u8?key=8wpVvoQC5KWLpeCEkmAo1w&expires=1619752713
-#EXTINF:-1 group-title="51.79.225.14",八大娱乐台
-http://51.79.225.14:61980/myplay/cn_5_15004/index.m3u8?key=Ocpcbv1_cU32WQtWmtYOHw&expires=1619797827
-#EXTINF:-1 group-title="51.79.225.14",八大娱乐台
-http://51.79.226.18:61980/myplay/cn_5_15004/index.m3u8?key=tdtQwX2MPq7NGXfIy6MwMA&expires=1619752624
-#EXTINF:-1 group-title="51.79.225.14",八大综合台
-http://51.79.225.14:61980/myplay/cn_5_15002/index.m3u8?key=1km0Dvqq7F4knkmWTahKOg&expires=1619752668
-#EXTINF:-1 group-title="51.79.225.14",东风卫视
-http://51.79.226.18:61980/myplay/cn_2_12015/index.m3u8?key=_psCejrgkZJoqVBMvTy0eg&expires=1619751720
-#EXTINF:-1 group-title="51.79.225.14",东森财经新闻
-http://51.79.226.18:61980/myplay/cn_4_14004/index.m3u8?key=OyZjx-S3UurPVewRawkMQQ&expires=1619752300
-#EXTINF:-1 group-title="51.79.225.14",东森超视
-http://51.79.225.14:61980/myplay/cn_4_14008/index.m3u8?key=gM7lRLUnp_JaYBDNuo-ILA&expires=1619752351
-#EXTINF:-1 group-title="51.79.225.14",东森戏剧
-http://51.79.225.14:61980/myplay/cn_4_14005/index.m3u8?key=StaJZiJLbSgbdnZmGy5Z2Q&expires=1619752340
-#EXTINF:-1 group-title="51.79.225.14",东森新闻
-http://51.79.225.14:61980/myplay/cn_4_14001/index.m3u8?key=mli6b9_mTZTVAA_MLHid8Q&expires=1619752285
-#EXTINF:-1 group-title="51.79.225.14",东森幼幼
-http://51.79.225.14:61980/myplay/cn_4_14007/index.m3u8?key=WVoJvR9mvi9R6qBHx1Dgyw&expires=1619752381
-#EXTINF:-1 group-title="51.79.225.14",东森综合
-http://51.79.225.14:61980/myplay/cn_4_14006/index.m3u8?key=Hjup2xiJDpRFlc30-0xa5w&expires=1619752365
-#EXTINF:-1 group-title="51.79.225.14",动物星球
-http://51.79.225.14:61980/myplay/cn_3_13014/index.m3u8?key=Nq0VqN5m6z2h-6EDiNCOrQ&expires=1619751834
-#EXTINF:-1 group-title="51.79.225.14",非凡商业
-http://51.79.226.18:61980/myplay/cn_2_12024/index.m3u8?key=UZzAw8L7sa4ChnIuX0-_Hg&expires=1619750914
-#EXTINF:-1 group-title="51.79.225.14",非凡新闻
-http://51.79.225.14:61980/myplay/cn_2_12023/index.m3u8?key=_6W6QW2HI9-4ElLfj8UpRQ&expires=1619750897
-#EXTINF:-1 group-title="51.79.225.14",翡翠台
-http://23.237.61.18:61980/myplay/ml2_884/index.m3u8?key=wBk0QHtv8Qq06OCbrfk-UQ&expires=1619753111
-#EXTINF:-1 group-title="51.79.225.14",高点综合
-http://51.79.225.14:61980/myplay/cn_2_12003/index.m3u8?key=T1Dk1lyErzbBTuoahcrRYg&expires=1619751293
-#EXTINF:-1 group-title="51.79.225.14",公视
-http://51.79.226.18:61980/myplay/cn_0_8817/index.m3u8?key=UUzBj7KkqP2teobh4DSpzg&expires=1619750473
-#EXTINF:-1 group-title="51.79.225.14",公视三台
-http://51.79.225.14:61980/myplay/cn_0_8819/index.m3u8?key=cCoMfhGxMFQSIZQSxWbBPA&expires=1619750540
-#EXTINF:-1 group-title="51.79.225.14",公视台语
-http://51.79.225.14:61980/myplay/cn_0_8818/index.m3u8?key=kG62kmxw0MOe8V0IDUCHSA&expires=1619750499
-#EXTINF:-1 group-title="51.79.225.14",国兴卫视
-http://51.79.226.18:61980/myplay/cn_2_12022/index.m3u8?key=2PTYEhnxZyQrGYRoBN21Yw&expires=1619751817
-#EXTINF:-1 group-title="51.79.225.14",韩国娱乐台
-http://51.79.226.18:61980/myplay/cn_1_11016/index.m3u8?key=dqurssAvZ5Hebfh1666Cwg&expires=1619751129
-#EXTINF:-1 group-title="51.79.225.14",华视
-http://51.79.226.18:61980/myplay/cn_0_8816/index.m3u8?key=umrl0WknDtiz9rYKP9Ylhw&expires=1619750629
-#EXTINF:-1 group-title="51.79.225.14",华视新闻资讯
-http://51.79.226.18:61980/myplay/cn_0_8823/index.m3u8?key=pUmMqa_pgfO8kL265M7rBQ&expires=1619750656
-#EXTINF:-1 group-title="51.79.225.14",欢喜台
-http://23.237.61.18:61980/myplay/c_58026/index.m3u8?key=lnNcW1hP2slP8Pcr4HdiOA&expires=1619753157
-#EXTINF:-1 group-title="51.79.225.14",美食星球
-http://51.79.225.14:61980/myplay/cn_0_8804/index.m3u8?key=7jV7ie-l6-xUWKSNqn0YSA&expires=1619752730
-#EXTINF:-1 group-title="51.79.225.14",民视
-http://51.79.225.14:61980/myplay/cn_0_8813/index.m3u8?key=CXCk9GDldGuJPu8pcj6-qQ&expires=1619750414
-#EXTINF:-1 group-title="51.79.225.14",民视新闻台
-http://51.79.225.14:61980/myplay/cn_0_8820/index.m3u8?key=5wmVKXFXgwXkgKSNsjNkDw&expires=1619750450
-#EXTINF:-1 group-title="51.79.225.14",年代新闻
-http://51.79.226.18:61980/myplay/cn_2_12017/index.m3u8?key=XrR71BfvYM5CIxACwxjhqg&expires=1619751746
-#EXTINF:-1 group-title="51.79.225.14",年代MUCH
-http://51.79.226.18:61980/myplay/cn_2_12016/index.m3u8?key=U37ORCqSrVHML_8wCMjYLA&expires=1619751733
-#EXTINF:-1 group-title="51.79.225.14",霹雳台湾台
-http://51.79.226.18:61980/myplay/cn_2_12020/index.m3u8?key=_I0bgX5nKRSS65HXAEO2pA&expires=1619751788
-#EXTINF:-1 group-title="51.79.225.14",三立财经新闻iNEWS
-http://51.79.225.14:61980/myplay/cn_4_14022/index.m3u8?key=8Hw53lZCM95AwH5Hqxs64A&expires=1619752189
-#EXTINF:-1 group-title="51.79.225.14",三立都会台
-http://51.79.226.18:61980/myplay/cn_4_14024/index.m3u8?key=fQwPH-LlXlED3L_wA_5xkA&expires=1619752258
-#EXTINF:-1 group-title="51.79.225.14",三立台湾台
-http://51.79.226.18:61980/myplay/cn_4_14023/index.m3u8?key=rSl37Vzk2kxWfow5yXN0zA&expires=1619752239
-#EXTINF:-1 group-title="51.79.225.14",三立戏剧台
-http://51.79.225.14:61980/myplay/cn_0_8809/index.m3u8?key=1JpWkzM6L8vhV4OMVvdVqw&expires=1619752176
-#EXTINF:-1 group-title="51.79.225.14",三立新闻台
-http://51.79.226.18:61980/myplay/cn_4_14021/index.m3u8?key=pTRRqfSx_iQ1yGS0hL-5jw&expires=1619752272
-#EXTINF:-1 group-title="51.79.225.14",双星
-http://23.237.61.18:61980/myplay/c_58027/index.m3u8?key=W2m3k3DFbMMVip0Yffue_A&expires=1619753142
-#EXTINF:-1 group-title="51.79.225.14",台视
-http://51.79.225.14:61980/myplay/cn_0_8815/index.m3u8?key=PHtqDfb1MfDflNOj55yMZw&expires=1619750559
-#EXTINF:-1 group-title="51.79.225.14",台视财经
-http://51.79.225.14:61980/myplay/cn_0_8829/index.m3u8?key=M7B0vM_r-Pj4Bqhtdj5oHg&expires=1619750993
-#EXTINF:-1 group-title="51.79.225.14",台视新闻
-http://51.79.226.18:61980/myplay/cn_0_8822/index.m3u8?key=sH0UODsm8u5GvecP38qMRw&expires=1619750613
-#EXTINF:-1 group-title="51.79.225.14",台视综合
-http://51.79.225.14:61980/myplay/cn_0_8828/index.m3u8?key=6BKcuQfeMuD4xwvX-Q1_-A&expires=1619750591
-#EXTINF:-1 group-title="51.79.225.14",纬来日本
-http://51.79.226.18:61980/myplay/cn_4_14013/index.m3u8?key=3dPxGzdpOcrn6KyBS1cLjg&expires=1619752434
-#EXTINF:-1 group-title="51.79.225.14",纬来戏剧
-http://51.79.226.18:61980/myplay/cn_4_14012/index.m3u8?key=dqw3WQqJKC60zZQXGg6Caw&expires=1619752459
-#EXTINF:-1 group-title="51.79.225.14",纬来育乐
-http://51.79.226.18:61980/myplay/cn_4_14010/index.m3u8?key=UgnW191-rqM40QaxYIeRcg&expires=1619752421
-#EXTINF:-1 group-title="51.79.225.14",纬来综合
-http://51.79.226.18:61980/myplay/cn_4_14014/index.m3u8?key=KJCw4BdN7C93bXuasSzC_A&expires=1619752393
-#EXTINF:-1 group-title="51.79.225.14",卫视中文台
-http://51.79.225.14:61980/myplay/cn_3_13018/index.m3u8?key=ghtsnd3M8HQN6MXEyb0KZA&expires=1619751022
-#EXTINF:-1 group-title="51.79.225.14",小太阳
-http://23.237.61.18:61980/myplay/c_58021/index.m3u8?key=0qrtV_zPE0-4Vf4_MvCXAQ&expires=1619753169
-#EXTINF:-1 group-title="51.79.225.14",星卫娱乐台
-http://51.79.225.14:61980/myplay/cn_1_11004/index.m3u8?key=UpdUoXWLIsSkDPGEFMM72A&expires=1619751087
-#EXTINF:-1 group-title="51.79.225.14",星卫娱乐台
-http://51.79.225.14:61980/myplay/cn_1_11004/index.m3u8?key=UpdUoXWLIsSkDPGEFMM72A&expires=1619751087
-#EXTINF:-1 group-title="51.79.225.14",亚洲旅游台
-http://51.79.226.18:61980/myplay/cn_1_11020/index.m3u8?key=IkdI0uNmhO2aAe-6VUdOaA&expires=1619751207
-#EXTINF:-1 group-title="51.79.225.14",壹电视新闻台
-http://51.79.226.18:61980/myplay/cn_2_12004/index.m3u8?key=pwhtTpDIz9iiCCAKZ9Suuw&expires=1619751308
-#EXTINF:-1 group-title="51.79.225.14",壹新闻 NEXTTV HD
-http://51.79.226.18:61980/myplay/cn_2_12004/index.m3u8?key=qyLtJevqNQyVGbnbZZFNkA&expires=1619800830
-#EXTINF:-1 group-title="51.79.225.14",中视经典
-http://51.79.225.14:61980/myplay/cn_0_8826/index.m3u8?key=XqbsuuIV6v6_-wYvr5_CNw&expires=1619750975
-#EXTINF:-1 group-title="51.79.225.14",中视菁采
-http://51.79.226.18:61980/myplay/cn_0_8827/index.m3u8?key=JDiUJOrs-JmRIUVojqaz2g&expires=1619750961
-#EXTINF:-1 group-title="51.79.225.14",中视新闻
-http://51.79.225.14:61980/myplay/cn_0_8821/index.m3u8?key=LzVrPNTF5j0LNplGQwmcUg&expires=1619750943
-#EXTINF:-1 group-title="51.79.225.14",中视HD
-http://51.79.226.18:61980/myplay/cn_0_8814/index.m3u8?key=kAsgfBGjGmb6sZZt8NfBiQ&expires=1619750928
-#EXTINF:-1 group-title="51.79.225.14",中天新闻
-http://51.79.226.18:61980/myplay/cn_4_14018/index.m3u8?key=tCrp--WjS9DHI1juV0iItA&expires=1619752548
-#EXTINF:-1 group-title="51.79.225.14",中天娱乐
-http://51.79.226.18:61980/myplay/cn_4_14020/index.m3u8?key=4CAzquCVuCfhd9ymJto4UQ&expires=1619752566
-#EXTINF:-1 group-title="51.79.225.14",中天综合
-http://51.79.225.14:61980/myplay/cn_4_14019/index.m3u8?key=ob-CZk_tHCYQOy5gdz4nwA&expires=1619752579
-#EXTINF:-1 group-title="51.79.225.14",AstroAEC
-http://23.237.61.18:61980/myplay/c_58025/index.m3u8?key=mW4tYRhnMd1I5qiJKwHKOA&expires=1619753082
-#EXTINF:-1 group-title="51.79.225.14",AstroAOD
-http://23.237.61.18:61980/myplay/ml2_882/index.m3u8?key=V0ieSExBzhG82IzXi2LmOw&expires=1619753097
-#EXTINF:-1 group-title="51.79.225.14",Baby First
-http://51.79.226.18:61980/myplay/cn_0_8803/index.m3u8?key=w90aEiizyvGoOAovkEB_Ig&expires=1619752824
-#EXTINF:-1 group-title="51.79.225.14",Baby TV
-http://51.79.225.14:61980/myplay/cn_1_11014/index.m3u8?key=NNexgFacfAQWgIb61Kp-Dg&expires=1619805794
-#EXTINF:-1 group-title="51.79.225.14",Cbeebies卡通
-http://51.79.225.14:61980/myplay/cn_1_11018/index.m3u8?key=Yor_Jg4cMAbcfIb97BIAgA&expires=1619751151
-#EXTINF:-1 group-title="51.79.225.14",Channel 5
-http://23.237.61.18:61980/myplay/c_10001/index.m3u8?key=VbgNioMsyl0soBzbeBxd9A&expires=1619752896
-#EXTINF:-1 group-title="51.79.225.14",Channel 8
-http://23.237.61.18:61980/myplay/c_10002/index.m3u8?key=_ej1kXW8hbn6MjTL72NhXw&expires=1619752912
-#EXTINF:-1 group-title="51.79.225.14",Channel U
-http://23.237.61.18:61980/myplay/c_10003/index.m3u8?key=gEyhMyCdPo-SVGENJg9_4A&expires=1619752925
-#EXTINF:-1 group-title="51.79.225.14",CN卡通频道
-http://51.79.225.14:61980/myplay/cn_3_13015/index.m3u8?key=0koJ4LVJ4rBHvSx0cH_kvQ&expires=1619752093
-#EXTINF:-1 group-title="51.79.225.14",CNA
-http://23.237.61.18:61980/myplay/c_10007/index.m3u8?key=M_Jb-0ZmTxWMN58CgPAiXA&expires=1619752969
-#EXTINF:-1 group-title="51.79.225.14",CNN
-http://51.79.226.18:61980/myplay/cn_2_12012/index.m3u8?key=qlzvOYj_WYfJQVlhsIAy7Q&expires=1619751649
-#EXTINF:-1 group-title="51.79.225.14",Disney卡通
-http://51.79.226.18:61980/myplay/cn_3_13019/index.m3u8?key=lVz-8eIGV9fwZxvlGr2OmA&expires=1619752162
-#EXTINF:-1 group-title="51.79.225.14",FOX
-http://51.79.226.18:61980/myplay/cn_2_12001/index.m3u8?key=OcpLmCmH_YBoz-az6OqF8A&expires=1619751229
-#EXTINF:-1 group-title="51.79.225.14",HakkaTV客家电视
-http://51.79.225.14:61980/myplay/cn_0_8825/index.m3u8?key=0yyRh1y1hN2FNGhwXYFLVA&expires=1619750852
-#EXTINF:-1 group-title="51.79.225.14",JET综合
-http://51.79.225.14:61980/myplay/cn_2_12018/index.m3u8?key=acBxM_YaKLMakRHjFay_UA&expires=1619751758
-#EXTINF:-1 group-title="51.79.225.14",MediaCORP
-http://23.237.61.18:61980/myplay/c_10005/index.m3u8?key=3Wqgbw60rtrxjZLC9FKnsA&expires=1619752954
-#EXTINF:-1 group-title="51.79.225.14",MOMO亲子台
-http://51.79.225.14:61980/myplay/cn_2_12021/index.m3u8?key=7IdIMVXil4VShG5tYIVG4g&expires=1619751802
-#EXTINF:-1 group-title="51.79.225.14",MTV
-http://51.79.226.18:61980/myplay/cn_2_12013/index.m3u8?key=dZ54lFNdsqhUl8q7RarIyg&expires=1619801608
-#EXTINF:-1 group-title="51.79.225.14",NBA动态
-http://51.79.226.18:61980/myplay/cn_0_8810/index.m3u8?key=h3ViXV6AHEumLa9q98uu3g&expires=1619751706
-#EXTINF:-1 group-title="51.79.225.14",TITV原住民频道
-http://51.79.225.14:61980/myplay/cn_0_8824/index.m3u8?key=WqiI7P1t2hg4Lu4wS4sYuw&expires=1619750882
-#EXTINF:-1 group-title="51.79.225.14",TV1
-http://23.237.61.18:61980/myplay/c_58001/index.m3u8?key=anH87p91RfuA8XGAqyxv4Q&expires=1619753000
-#EXTINF:-1 group-title="51.79.225.14",TV2
-http://23.237.61.18:61980/myplay/c_58002/index.m3u8?key=NCKnGD9Q52nlt8rEwL--1Q&expires=1619753013
-#EXTINF:-1 group-title="51.79.225.14",TV3
-http://23.237.61.18:61980/myplay/c_58003/index.m3u8?key=z-w7j4AQqUk6TPEwbBs68w&expires=1619753031
-#EXTINF:-1 group-title="51.79.225.14",TV9
-http://23.237.61.18:61980/myplay/c_58007/index.m3u8?key=l5lg_6GXu5jjVm63-771jg&expires=1619753068
-#EXTINF:-1 group-title="51.79.225.14",TVBS HD
-http://51.79.225.14:61980/myplay/cn_4_14015/index.m3u8?key=KSfFScvbZO-sF9-DjPe41A&expires=1619752473
-#EXTINF:-1 group-title="51.79.225.14",TVBS欢乐台
-http://51.79.225.14:61980/myplay/cn_4_14016/index.m3u8?key=Zxdx_T8QlJx6Y-gdMQ7L5w&expires=1619752531
-#EXTINF:-1 group-title="51.79.225.14",TVBS新闻台
-http://51.79.226.18:61980/myplay/cn_4_14017/index.m3u8?key=xLUjdlve4_TeCNCNHU4-
-#EXTINF:-1 group-title="51.79.225.14",TVN
-http://51.79.225.14:61980/myplay/cn_1_11015/index.m3u8?key=GrP7Vqa97Uv_NsWJ0vxzXQ&expires=1619751445
-#EXTINF:-1 group-title="51.79.225.14",东森电影
-http://51.79.225.14:61980/myplay/cn_4_14002/index.m3u8?key=HLNq34-eAFm2fXS-rHaOVw&expires=1619752327
-#EXTINF:-1 group-title="51.79.225.14",东森洋片
-http://51.79.226.18:61980/myplay/cn_4_14003/index.m3u8?key=9URPAMJJw1TFbrI3tQRQnQ&expires=1619752314
-#EXTINF:-1 group-title="51.79.225.14",WarnerTV
-http://51.79.225.14:61980/myplay/cn_1_11011/index.m3u8?key=jCWkXj51DnTuzKkTy9U2zA&expires=1619751115
-#EXTINF:-1 group-title="51.79.225.14",龙翔时代LSTime电影台
-http://51.79.225.14:61980/myplay/cn_2_12019/index.m3u8?key=ZvqtNew3OCKFsT6fICjDcw&expires=1619751772
-#EXTINF:-1 group-title="51.79.225.14",美亚电影台
-http://51.79.225.14:61980/myplay/cn_1_11001/index.m3u8?key=Lnk-DSysZTMtzfKdE88O6Q&expires=1619751007
-#EXTINF:-1 group-title="51.79.225.14",卫视电影台
-http://51.79.226.18:61980/myplay/cn_3_13017/index.m3u8?key=7vvZxAMrJrUJeKib-THCqg&expires=1619751038
-#EXTINF:-1 group-title="51.79.225.14",卫视洋片台
-http://51.79.225.14:61980/myplay/cn_1_11002/index.m3u8?key=DJ70mf4qr1Itl7zL_okmWw&expires=1619751050
-#EXTINF:-1 group-title="51.79.225.14",星卫HD电影
-http://51.79.225.14:61980/myplay/cn_1_11003/index.m3u8?key=oKWUpAbM5EtyHywZ_S_4iA&expires=1619751073
-#EXTINF:-1 group-title="51.79.225.14",ANIMAX
-http://51.79.226.18:61980/myplay/cn_3_13020/index.m3u8?key=0Ms5mxmDZ38zvb3doB3DEQ&expires=1619751846
-#EXTINF:-1 group-title="51.79.225.14",AXN
-http://51.79.225.14:61980/myplay/cn_3_13021/index.m3u8?key=CksTK8L3g0kKdkgaywLRRg&expires=1619751860
-#EXTINF:-1 group-title="51.79.225.14",CINEMAX
-http://51.79.226.18:61980/myplay/cn_3_13022/index.m3u8?key=htVehSIFpbpa4d7PqqIQnA&expires=1619752148
-#EXTINF:-1 group-title="51.79.225.14",FOX MOVIES
-http://51.79.226.18:61980/myplay/cn_2_12002/index.m3u8?key=J6rMRQrYMkPzrS6Ko5u8qA&expires=1619751247
-#EXTINF:-1 group-title="51.79.225.14",FOXCRIME
-http://51.79.225.14:61980/myplay/cn_1_11009/index.m3u8?key=oy2wgqBqT-q7BmFe_GJAhw&expires=1619751260
-#EXTINF:-1 group-title="51.79.225.14",FoxFamilyMovies
-http://51.79.226.18:61980/myplay/cn_1_11010/index.m3u8?key=7RzTSBvAzMKSWSQgGu1clw&expires=1619751278
-#EXTINF:-1 group-title="51.79.225.14",FXHD
-http://51.79.225.14:61980/myplay/cn_1_11012/index.m3u8?key=5GiPGoIvVL0ATzoDZVJx3w&expires=1619751498
-#EXTINF:-1 group-title="51.79.225.14",HBO
-http://51.79.225.14:61980/myplay/cn_3_13007/index.m3u8?key=r2j13D8GzNBieixPOJMLUA&expires=1619751998
-#EXTINF:-1 group-title="51.79.225.14",HBOHD
-http://51.79.226.18:61980/myplay/cn_3_13001/index.m3u8?key=y0R7VhK2PB284XzSGXFA3A&expires=1619801185
-#EXTINF:-1 group-title="51.79.225.14",HBOHITS
-http://51.79.226.18:61980/myplay/cn_3_13002/index.m3u8?key=oc8QwOaFC2f3x_CSOAd2Ug&expires=1619751914
-#EXTINF:-1 group-title="51.79.225.14",HBOSignature
-http://51.79.226.18:61980/myplay/cn_3_13004/index.m3u8?key=p1z6zi6u4Egpl6KjZWKoag&expires=1619751946
-#EXTINF:-1 group-title="51.79.225.14",HBOFamily
-http://51.79.226.18:61980/myplay/cn_3_13003/index.m3u8?key=cFNUVglQ_WXR3eOlVB7KKQ&expires=1619751930
-#EXTINF:-1 group-title="51.79.225.14",
-http://51.79.226.18:61980/myplay/cn_3_13016/index.m3u8?key=OitnVvyD63VMFBbR6gOvpw&expires=1619752113
-#EXTINF:-1 group-title="51.79.225.14",StarMoviesHD
-http://51.79.226.18:61980/myplay/cn_1_11002/index.m3u8?key=sxIzsfwKCbQAUBYfB5I4BQ&expires=1619805136
-#EXTINF:-1 group-title="51.79.225.14",动物星球
-http://51.79.225.14:61980/myplay/cn_3_13014/index.m3u8?key=Nq0VqN5m6z2h-6EDiNCOrQ&expires=1619751834
-#EXTINF:-1 group-title="51.79.225.14",BBC Earth
-http://51.79.226.18:61980/myplay/cn_1_11005/index.m3u8?key=P1dZ4VMmZaK0VsWsN_ad6A&expires=1619752767
-#EXTINF:-1 group-title="51.79.225.14",BBC Lifestyle
-http://51.79.226.18:61980/myplay/cn_0_8805/index.m3u8?key=QVlkEzUnWCTjpVMZ694ibg&expires=1619752755
-#EXTINF:-1 group-title="51.79.225.14",Crime Investigation
-http://51.79.226.18:61980/myplay/cn_1_11013/index.m3u8?key=hiMXyiv8qWHDc8ahHXMEFQ&expires=1619751521
-#EXTINF:-1 group-title="51.79.225.14",EVE
-http://51.79.226.18:61980/myplay/cn_3_13006/index.m3u8?key=fg98RLD1M-bBz29WoiRFBQ&expires=1619751986
-#EXTINF:-1 group-title="51.79.225.14",HGTV
-http://51.79.226.18:61980/myplay/cn_0_8808/index.m3u8?key=MGG_VSMljO-9XDa0evkPqQ&expires=1619752884
-#EXTINF:-1 group-title="51.79.225.14",LifeTime
-http://51.79.225.14:61980/myplay/cn_1_11017/index.m3u8?key=5sjAYz0y6frAQbLwqFlexA&expires=1619751188
-#EXTINF:-1 group-title="51.79.225.14",国家地理
-http://51.79.226.18:61980/myplay/cn_3_13012/index.m3u8?key=kZy6o5rX918JM9Iznd0z6w&expires=1619752061
-#EXTINF:-1 group-title="51.79.225.14",国家地理野生
-http://51.79.226.18:61980/myplay/cn_1_11008/index.m3u8?key=14rnxyfjlR8Tb6zTvr_Xwg&expires=1619810441
-#EXTINF:-1 group-title="51.79.225.14",Discovery
-http://51.79.226.18:61980/myplay/cn_3_13008/index.m3u8?key=80RyKN-1BEjGTpu4OE_CAg&expires=1619752011
-#EXTINF:-1 group-title="51.79.225.14",DiscoveryAsia
-http://51.79.225.14:61980/myplay/cn_3_13009/index.m3u8?key=RSD-FWww4vNYCHWEb3HGKQ&expires=1619752031
-#EXTINF:-1 group-title="51.79.225.14",DiscoveryScirnce
-http://51.79.225.14:61980/myplay/cn_3_13010/index.m3u8?key=-rpLf_zqMiRfdqf-6hLqtw&expires=1619752045
-#EXTINF:-1 group-title="51.79.225.14",Discovery Turbo
-http://51.79.225.14:61980/myplay/cn_3_13011/index.m3u8?key=zAjJU9MPRxgCuwFXCY47ow&expires=1619800149
-#EXTINF:-1 group-title="51.79.225.14",DMAX
-http://51.79.225.14:61980/myplay/cn_3_13011/index.m3u8?key=CQzIYgbW8PEbElmw_LfRwA&expires=1619782464
-#EXTINF:-1 group-title="51.79.225.14",History
-http://51.79.225.14:61980/myplay/cn_0_8811/index.m3u8?key=nKvpZ-_HNsh8kjwg2114Dg&expires=1619752852
-#EXTINF:-1 group-title="51.79.225.14",History2
-http://51.79.225.14:61980/myplay/cn_0_8812/index.m3u8?key=6xPmC6zfqIMnnifkJ7VpIQ&expires=1619752867
-#EXTINF:-1 group-title="51.79.225.14",Travel Channel
-http://51.79.226.18:61980/myplay/cn_3_13024/index.m3u8?key=xd30Jl0_rjciy69IfVaZBQ&expires=1619751889
-#EXTINF:-1 group-title="51.79.225.14",博斯高球1
-http://51.79.226.18:61980/myplay/cn_2_12007/index.m3u8?key=cM_R4mkBGh6oss_nDU0wrw&expires=1619751569
-#EXTINF:-1 group-title="51.79.225.14",博斯高球2
-http://51.79.225.14:61980/myplay/cn_2_12008/index.m3u8?key=PWeO2RTVg-MozBHBXdeZuQ&expires=1619751583
-#EXTINF:-1 group-title="51.79.225.14",博斯魅力
-http://51.79.225.14:61980/myplay/cn_2_12009/index.m3u8?key=W6od771Vy138EzFXai1JcQ&expires=1619751604
-#EXTINF:-1 group-title="51.79.225.14",博斯网球
-http://51.79.225.14:61980/myplay/cn_2_12010/index.m3u8?key=PaZG6coQaDgBc6_rYumDuw&expires=1619751620
-#EXTINF:-1 group-title="51.79.225.14",博斯无限
-http://51.79.226.18:61980/myplay/cn_2_12011/index.m3u8?key=gSZxXQ6eU1ik-Ky3sSSiSw&expires=1619751633
-#EXTINF:-1 group-title="51.79.225.14",博斯运动1
-http://51.79.226.18:61980/myplay/cn_2_12005/index.m3u8?key=FnfJ8fYGMfVm6VuVIeRehQ&expires=1619751542
-#EXTINF:-1 group-title="51.79.225.14",博斯运动2
-http://51.79.225.14:61980/myplay/cn_2_12006/index.m3u8?key=rPE2oO_Fw_P4RkBHc4_dQg&expires=1619751556
-#EXTINF:-1 group-title="51.79.225.14",纬来体育
-http://51.79.225.14:61980/myplay/cn_4_14011/index.m3u8?key=wAR9-Zq3gxwedUl6IlMxGg&expires=1619752445
-#EXTINF:-1 group-title="51.79.225.14",ELEVEN体育一台
-http://51.79.225.14:61980/myplay/cn_1_11006/index.m3u8?key=gPQ_4f4mL_TAi_qLAKV9cQ&expires=1619782030
-#EXTINF:-1 group-title="51.79.225.14",ELEVEN体育二台
-http://51.79.226.18:61980/myplay/cn_1_11007/index.m3u8?key=UjqEuzqxNlqypZukUZKJzw&expires=1619751479
-#EXTINF:-1 group-title="51.79.225.14",Euro Sports
-http://51.79.225.14:61980/myplay/cn_3_13023/index.m3u8?key=TXhmfZIeHRRQ72rhaNfS8Q&expires=1619752132
-#EXTINF:-1 group-title="51.79.225.14",Z频道
-http://51.79.226.18:61980/myplay/cn_2_12014/index.m3u8?key=ItGF38WfLA0BpJCdw4_3wQ&expires=1619751680
-
-
-
-
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 group-title="HBO-Thai",FOX THAI
-https://livecdn.fptplay.net/foxlive/foxmovieshd_hls.smil/chunklist_b1200000.m3u8,
-#EXTINF:-1 group-title="HBO-Thai",FOX MOVIES World
-https://livecdn.fptplay.net/foxlive/foxmovieshd_hls.smil/chunklist_b2500000.m3u8,
-#EXTINF:-1 group-title="HBO-Thai",FOX Movies
-https://livecdn.fptplay.net/foxlive/foxmovieshd_hls.smil/chunklist_b2500000.m3u8,
-#EXTINF:-1 group-title="HBO-Thai",BLUE ANT ENTERTAINMENT
-https://livecdn.fptplay.net/hda/blueantent_hls.smil/chunklist_b2500000.m3u8,
-#EXTINF:-1 group-title="HBO-Thai",BLUE ANT EXTREME
-https://livecdn.fptplay.net/hda/blueantext_hls.smil/chunklist_b2500000.m3u8,
-#EXTINF:-1 group-title="HBO-Thai",Fox Family Movies
-https://livecdn.fptplay.net/hda/foxfamilymovies_hls.smil/chunklist_b2500000.m3u8,
-#EXTINF:-1 group-title="HBO-Thai",KIX MALAY
-https://livecdn.fptplay.net/hda/kixhd_hls.smil/chunklist_b2500000.m3u8,
-#EXTINF:-1 group-title="HBO-Thai",KBS WORLD
-https://livecdn.fptplay.net/sdb/kbs_hls.smil/chunklist_b1200000.m3u8,
-
-
-
-#EXTM3U
-#EXTINF:-1 group-title="ThaiMovie",[V] HD
-https://livecdn.fptplay.net/foxlive/channelvhd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Fox HD
-https://livecdn.fptplay.net/foxlive/foxhd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Fox Life
-https://livecdn.fptplay.net/foxlive/foxlifehd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Fox Movies
-https://livecdn.fptplay.net/foxlive/foxmovieshd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",National Geographic HD
-https://livecdn.fptplay.net/foxlive/natgeohd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Blue Ant Entertainment
-https://livecdn.fptplay.net/hda/blueantent_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Blue Ant Extreme
-https://livecdn.fptplay.net/hda/blueantext_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Fox Family Movies
-https://livecdn.fptplay.net/hda/foxfamilymovies_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",KIX
-https://livecdn.fptplay.net/hda/kixhd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",KIX TV
-https://livecdn.fptplay.net/hda/kixhd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Animal Planet
-https://livecdn.fptplay.net/qnetlive/animalplanet_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",KBS World
-https://livecdn.fptplay.net/sdb/kbs_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Asian Food Network
-https://livecdn.fptplay.net/world/afchd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Arirang
-https://livecdn.fptplay.net/world/arirang_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Da Vinci
-https://livecdn.fptplay.net/world/davincihd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",DW
-https://livecdn.fptplay.net/world/dwenglish_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",France 24 (English)
-https://livecdn.fptplay.net/world/france24_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",CNA
-https://livecdn.fptplay.net/world/newsasia_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",NHK World Japan
-https://livecdn.fptplay.net/world/nhkworld_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Outdoor Channel
-https://livecdn.fptplay.net/world/outdoorfhd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Outdoor Channel (Vie)
-https://livecdn.fptplay.net/world/outdoorfhd_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",TV5 Monde Asie
-https://livecdn.fptplay.net/world/tv5_hls.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="ThaiMovie",HBO FAMILY
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/FAMILY/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",HBO Family Multilingual subtitles
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/FAMILY/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",HBO
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/HBO/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",HBO Multilingual subtitles
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/HBO/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",HBO HITS
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/HITS/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",[TW] HBO Hits Multilingual subtitles
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/HITS/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",CINEMAX
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/MAX/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",CINEMAX Multilingual subtitles
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/MAX/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",HBO ? Multilingual subtitles
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/MSIA/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Red by HBO Multilingual subtitles
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/RED/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",RED BY HBO
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/RED/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",HBO SIGNATURE
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/SIG/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",HBO Signature Multilingual subtitles
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/SIG/index.m3u8
-#EXTINF:-1 group-title="ThaiMovie",Bloomberg TV Asia HD
-https://liveprodapnortheast.global.ssl.fastly.net/btv/desktop/ap_live.m3u8
-
-
-
-HBO HD,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10117
-HBO2 HD,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10118
-HBO Family HD,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10121
-HBO Signature HD,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10122
-HBO PLUS HD,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10119
-HBO POP HD,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10123
-HBO FHD HVEC,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10293
-HBO Mundi HD,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10294
-HBO Xtreme HD,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10295
-HBO FAMILY H.265,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10615
-HBO H.265,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10618
-HBO MUNDI H.265,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10620
-HBO PLUS H.265,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10623
-HBO POP H.265,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10626
-HBO SIGNATURE H.265,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10630
-HBO XTREME H.265,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10633
-HBO 2 H.265,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10740
-HBO MAX 1,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/10934
-HBO MAX 2 HD,http://brtv2021.top:8080/Fuyjhhg435/GgQZgpNZjF/11192
+#EXTINF:-1 tvg-name="HBO 2" group-title="HBO",HBO 2
+http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO 2 Latin America" group-title="HBO",HBO 2 Latin America
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-name="HBO 3" group-title="HBO",HBO 3
+http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO Family Latin America" group-title="HBO",HBO Family Latin America
+http://45.171.64.30:6060/play/a00k/index.m3u8
+#EXTINF:-1 tvg-name="HBO HD" group-title="HBO",HBO HD
+http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=af9f63e3ce17d907fc75fc549b2b88c4&st2=1607359673&ss=fb6fb6091c683a55e8a064f9ba1f0a8c
+#EXTINF:-1 tvg-name="HBO Latin America" group-title="HBO",HBO Latin America
+https://streaming.onnethn.com/HBO/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO Xtreme Latin America" group-title="HBO",HBO Xtreme Latin America
+http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
+#EXTINF:-1 tvg-name="HBO+ Latin America" group-title="HBO",HBO+ Latin America
+http://15.204.246.24:8080/HBOPlusHD/index.m3u8
+#EXTINF:-1 tvg-name="HBO原創" group-title="HBO",HBO原創
+http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8?tid=m48ee99a5dacb15948906&ct=17874&tsum=3d127801d49fa098b4118400117b4fbb
+#EXTINF:-1 tvg-name="凤凰卫视中文台" group-title="凤凰卫视",凤凰卫视中文台
+http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
+#EXTINF:-1 tvg-name="凤凰卫视资讯台" group-title="凤凰卫视",凤凰卫视资讯台
+http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
+#EXTINF:-1 tvg-name="AMC電影台" group-title="台湾",AMC電影台
+http://50.7.38.210:8072/starmoviesgold_twn/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=002dd50f18cad9ba22d7c4217fc0061e
+#EXTINF:-1 tvg-name="AXN HD" group-title="台湾",AXN HD
+http://50.7.38.210:8072/axn_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=3dcf9b3181c32451c5947e3c89f5a59f
+#EXTINF:-1 tvg-name="BBC EARTH HD" group-title="台湾",BBC EARTH HD
+http://50.7.38.210:8072/bbcearth_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="CARTOONITO" group-title="台湾",CARTOONITO
+https://hami.gxdx.org/hami/1889.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="CATCHPLAY電影" group-title="台湾",CATCHPLAY電影
+http://50.7.38.210:8072/catchplay_twn/playlist.m3u8?tid=ma51023a5bb5c15986498&ct=17874&tsum=2de38c0bcaece3cb5c50d0d600357cb0
+#EXTINF:-1 tvg-name="CBeebies" group-title="台湾",CBeebies
+https://hami.gxdx.org/hami/1711.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="CINEMAX HD" group-title="台湾",CINEMAX HD
+http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mf18038aaba6311485855&ct=17874&tsum=63ee6bcdb705ee72ea3d0f0d84ed6df1
+#EXTINF:-1 tvg-name="CN卡通頻道" group-title="台湾",CN卡通頻道
+http://50.7.38.210:8072/momo1_twn/playlist.m3u8?tid=md272f875bb6916787346&ct=17874&tsum=0c38bae20c6db7e76ad1418654c8ccd4
+#EXTINF:-1 tvg-name="CN卡通频道" group-title="台湾",CN卡通频道
+https://hami.gxdx.org/hami/2002.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="CinemaWorld频道" group-title="台湾",CinemaWorld频道
+https://hami.gxdx.org/hami/2097.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="DAZN 1" group-title="台湾",DAZN 1
+http://50.7.38.210:8072/dazn1_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="DISCOVERY Asia" group-title="台湾",DISCOVERY Asia
+http://50.7.38.210:8072/discoverytwn_twn/playlist.m3u8?tid=m42a2d91d6f2413622196&ct=17874&tsum=3653c4c61f0a0443dbb256dc465b4715
+#EXTINF:-1 tvg-name="DISCOVERY DMAX" group-title="台湾",DISCOVERY DMAX
+http://50.7.38.210:8072/ba86fcd935/playlist.m3u8?tid=m1b458a366fcb&ct=18335&tsum=6ee1498a5e37d8bd1e3f62954629ed4f
+#EXTINF:-1 tvg-name="DISCOVERY科學" group-title="台湾",DISCOVERY科學
+http://50.7.38.210:8072//discoverysc_twn/playlist.m3u8?tid=mc6599c2e8abf17200438&ct=17877&tsum=04c82c404888445ec55711287ad6b21b
+#EXTINF:-1 tvg-name="DreamWorks" group-title="台湾",DreamWorks
+https://hami.gxdx.org/hami/1836.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="EYETV旅遊" group-title="台湾",EYETV旅遊
+http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=m3e96290c929116279255&ct=17874&tsum=7c060d25738e52e57372f408b9ccd0bc
+#EXTINF:-1 tvg-name="JET綜合HD" group-title="台湾",JET綜合HD
+http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=dbcd3bee1c683eb9c17eed335f7ac46e
+#EXTINF:-1 tvg-name="LiveABC互动英语频道" group-title="台湾",LiveABC互动英语频道
+https://hami.gxdx.org/hami/1914.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="MTV" group-title="台湾",MTV
+http://50.7.38.210:8072/mtvhd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=70664b52411a3cc82615d4b8f95f38da
+#EXTINF:-1 tvg-name="Mezzo Live" group-title="台湾",Mezzo Live
+https://hami.gxdx.org/hami/1757.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="Nick Jr." group-title="台湾",Nick Jr.
+https://hami.gxdx.org/hami/1939.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="ROCK Action" group-title="台湾",ROCK Action
+https://hami.gxdx.org/hami/2005.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="ROCK Entertainment" group-title="台湾",ROCK Entertainment
+https://hami.gxdx.org/hami/1860.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="ROCK X Stream" group-title="台湾",ROCK X Stream
+https://hami.gxdx.org/hami/1861.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="TVBS Asia" group-title="台湾",TVBS Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS HD" group-title="台湾",TVBS HD
+http://50.7.38.210:8072/tvbs/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS亚洲" group-title="台湾",TVBS亚洲
+http://50.7.38.210:8072/Tvbasia/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS新聞HD" group-title="台湾",TVBS新聞HD
+http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d
+#EXTINF:-1 tvg-name="TVBS新闻" group-title="台湾",TVBS新闻
+https://hami.gxdx.org/hami/1560.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="TVBS欢乐台" group-title="台湾",TVBS欢乐台
+https://hami.gxdx.org/hami/1559.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="TVBS歡樂HD" group-title="台湾",TVBS歡樂HD
+http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105
+#EXTINF:-1 tvg-name="TVBS精采" group-title="台湾",TVBS精采
+http://50.7.38.210:8072/jingtianintl_twn/playlist.m3u8?tid=MC7C4153806141538061&ct=19254&tsum=79854f3ccdc23693ea39da52af54d35b
+#EXTINF:-1 tvg-name="TVBS精采台" group-title="台湾",TVBS精采台
+https://hami.gxdx.org/hami/1789.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="Trace Sport Stars" group-title="台湾",Trace Sport Stars
+https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 tvg-name="Trace Urban" group-title="台湾",Trace Urban
+https://hami.gxdx.org/hami/1758.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="Warner TV" group-title="台湾",Warner TV
+https://hami.gxdx.org/hami/1888.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="amc电影台" group-title="台湾",amc电影台
+https://hami.gxdx.org/hami/1546.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="momo亲子台" group-title="台湾",momo亲子台
+https://hami.gxdx.org/hami/1865.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="momo综合台" group-title="台湾",momo综合台
+https://hami.gxdx.org/hami/2094.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="tvN" group-title="台湾",tvN
+https://hami.gxdx.org/hami/1884.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="三立iNEWS" group-title="台湾",三立iNEWS
+http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="三立台灣HD" group-title="台湾",三立台灣HD
+http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8
+#EXTINF:-1 tvg-name="三立新闻" group-title="台湾",三立新闻
+https://hami.gxdx.org/hami/1516.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="三立綜合HD" group-title="台湾",三立綜合HD
+http://50.7.38.210:8072/sanlizhonghe/playlist.m3u8?tid=m3362167a08a014596868&ct=17874&tsum=4472a7c943b67bf52fe5e836ca9f3b6b
+#EXTINF:-1 tvg-name="三立都會HD" group-title="台湾",三立都會HD
+http://50.7.38.210:8072/sanlidouhui_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=2c0d60d8f77bb34a41a164142275f92a&st2=1607353323&ss=43c885aa8ccfd39765ccca8fc967ee5f
+#EXTINF:-1 tvg-name="东森新闻台" group-title="台湾",东森新闻台
+https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+#EXTINF:-1 tvg-name="中天娛樂HD" group-title="台湾",中天娛樂HD
+http://50.7.38.210:8072/ctient/playlist.m3u8
+#EXTINF:-1 tvg-name="中天新聞" group-title="台湾",中天新聞
+https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
+#EXTINF:-1 tvg-name="中天綜合HD" group-title="台湾",中天綜合HD
+http://50.7.38.210:8072/ctizhonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="中視HD" group-title="台湾",中視HD
+http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
+#EXTINF:-1 tvg-name="中視新聞HD" group-title="台湾",中視新聞HD
+http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="中视" group-title="台湾",中视
+https://hami.gxdx.org/hami/1568.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="中视新闻" group-title="台湾",中视新闻
+https://hami.gxdx.org/hami/1567.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="中视经典" group-title="台湾",中视经典
+https://hami.gxdx.org/hami/1566.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="中视菁采" group-title="台湾",中视菁采
+https://hami.gxdx.org/hami/1541.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="亞洲旅遊" group-title="台湾",亞洲旅遊
+http://50.7.38.210:8072/asiatravel_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="八大戲劇HD" group-title="台湾",八大戲劇HD
+http://50.7.38.210:8072/badadrama/playlist.m3u8
+#EXTINF:-1 tvg-name="八大第一HD" group-title="台湾",八大第一HD
+http://50.7.38.210:8072/badafirst/playlist.m3u8
+#EXTINF:-1 tvg-name="八大精彩台" group-title="台湾",八大精彩台
+https://hami.gxdx.org/hami/1528.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="八大綜合HD" group-title="台湾",八大綜合HD
+http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13
+#EXTINF:-1 tvg-name="八大综艺台" group-title="台湾",八大综艺台
+https://hami.gxdx.org/hami/1549.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="华艺中文台" group-title="台湾",华艺中文台
+https://hami.gxdx.org/hami/1825.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="华视新闻资讯" group-title="台湾",华视新闻资讯
+https://hami.gxdx.org/hami/1569.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="博斯无限二台" group-title="台湾",博斯无限二台
+https://hami.gxdx.org/hami/1973.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="博斯无限台" group-title="台湾",博斯无限台
+https://hami.gxdx.org/hami/1882.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="博斯無限" group-title="台湾",博斯無限
+http://50.7.38.210:8072/bosiunlimited_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="博斯运动一台" group-title="台湾",博斯运动一台
+https://hami.gxdx.org/hami/1845.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="博斯高球一台" group-title="台湾",博斯高球一台
+https://hami.gxdx.org/hami/1846.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="博斯魅力网" group-title="台湾",博斯魅力网
+https://hami.gxdx.org/hami/1972.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="古典音乐台" group-title="台湾",古典音乐台
+https://hami.gxdx.org/hami/1539.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="台視HD" group-title="台湾",台視HD
+http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
+#EXTINF:-1 tvg-name="台視新聞HD" group-title="台湾",台視新聞HD
+http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
+#EXTINF:-1 tvg-name="台視綜合HD" group-title="台湾",台視綜合HD
+http://50.7.38.210:8072/ttvzhonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="台视" group-title="台湾",台视
+https://hami.gxdx.org/hami/1519.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="台视新闻" group-title="台湾",台视新闻
+http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-name="台视综合" group-title="台湾",台视综合
+https://hami.gxdx.org/hami/1790.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="台视财经" group-title="台湾",台视财经
+https://hami.gxdx.org/hami/1791.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="壹新聞HD" group-title="台湾",壹新聞HD
+http://50.7.38.210:8072/yinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=d2d2e257143b797bdd87599c64a25df3
+#EXTINF:-1 tvg-name="天映頻道電影" group-title="台湾",天映頻道電影
+http://50.7.38.210:8072/Celestial/playlist.m3u8
+#EXTINF:-1 tvg-name="好消息2真理造就" group-title="台湾",好消息2真理造就
+http://50.7.38.210:8072/good2_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="好萊塢電影HD" group-title="台湾",好萊塢電影HD
+http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
+#EXTINF:-1 tvg-name="寰宇新聞HD" group-title="台湾",寰宇新聞HD
+http://50.7.38.210:8072/huanyuxinwen_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="寰宇新闻" group-title="台湾",寰宇新闻
+https://hami.gxdx.org/hami/2069.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="寰宇新闻台湾台" group-title="台湾",寰宇新闻台湾台
+https://hami.gxdx.org/hami/2133.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="寰宇财经台" group-title="台湾",寰宇财经台
+https://hami.gxdx.org/hami/1841.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="尼克儿童频道" group-title="台湾",尼克儿童频道
+https://hami.gxdx.org/hami/1851.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="年代MUCH HD" group-title="台湾",年代MUCH HD
+http://50.7.38.210:8072/niandaitv_twn/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=bc1a723541cab0c6323b5137bd8c852f
+#EXTINF:-1 tvg-name="年代新聞HD" group-title="台湾",年代新聞HD
+http://50.7.38.210:8072/niandainews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="影迷数位电影台" group-title="台湾",影迷数位电影台
+https://hami.gxdx.org/hami/1689.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="愛爾達綜合" group-title="台湾",愛爾達綜合
+http://50.7.38.210:8072/eltazonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="東森幼幼HD" group-title="台湾",東森幼幼HD
+http://50.7.38.210:8072/yoyo_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="東森戲劇HD" group-title="台湾",東森戲劇HD
+http://50.7.38.210:8072/ettvdrama/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=21e68f0ed10b80837d69f731f8f7b6f0
+#EXTINF:-1 tvg-name="東森新聞HD" group-title="台湾",東森新聞HD
+http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef
+#EXTINF:-1 tvg-name="東森洋片" group-title="台湾",東森洋片
+http://50.7.38.210:8072/ettvwestern/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="東森綜合HD" group-title="台湾",東森綜合HD
+http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=m65c4e525f24617101171&ct=17874&tsum=663db593cfeefc92ce4b5d7461988f3f
+#EXTINF:-1 tvg-name="東森財經HD" group-title="台湾",東森財經HD
+http://50.7.38.210:8072/ettvcaijing_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="東森電影HD" group-title="台湾",東森電影HD
+http://50.7.38.210:8072/ettvmovie/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=1917ff051dd5221acc839c32956b0171
+#EXTINF:-1 tvg-name="民視HD" group-title="台湾",民視HD
+http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
+#EXTINF:-1 tvg-name="民視台灣" group-title="台湾",民視台灣
+http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="民視新聞HD" group-title="台湾",民視新聞HD
+http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
+#EXTINF:-1 tvg-name="民视" group-title="台湾",民视
+https://hami.gxdx.org/hami/1534.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="民视台湾" group-title="台湾",民视台湾
+https://hami.gxdx.org/hami/1579.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="民视影剧台" group-title="台湾",民视影剧台
+https://hami.gxdx.org/hami/1551.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="民视新闻" group-title="台湾",民视新闻
+https://hami.gxdx.org/hami/1533.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="民视新闻台" group-title="台湾",民视新闻台
+http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1 tvg-name="民视第一" group-title="台湾",民视第一
+https://hami.gxdx.org/hami/1535.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="民视综艺台" group-title="台湾",民视综艺台
+https://hami.gxdx.org/hami/1550.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="法國時裝頻道" group-title="台湾",法國時裝頻道
+http://50.7.38.210:8072/fashiontv_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="爱尔达体育MAX1台" group-title="台湾",爱尔达体育MAX1台
+https://hami.gxdx.org/hami/1853.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="爱尔达体育MAX2台" group-title="台湾",爱尔达体育MAX2台
+https://hami.gxdx.org/hami/1854.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="爱尔达体育MAX3台" group-title="台湾",爱尔达体育MAX3台
+https://hami.gxdx.org/hami/1855.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="爱尔达体育MAX4台" group-title="台湾",爱尔达体育MAX4台
+https://hami.gxdx.org/hami/1856.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="爱尔达宠物运动台" group-title="台湾",爱尔达宠物运动台
+https://hami.gxdx.org/hami/1518.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="爱尔达影剧台" group-title="台湾",爱尔达影剧台
+https://hami.gxdx.org/hami/1517.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="爱尔达日韩台" group-title="台湾",爱尔达日韩台
+https://hami.gxdx.org/hami/2079.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="爱尔达综合" group-title="台湾",爱尔达综合
+https://hami.gxdx.org/hami/1573.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="电影原声台CMusic" group-title="台湾",电影原声台CMusic
+https://hami.gxdx.org/hami/1938.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="空中英语教室" group-title="台湾",空中英语教室
+https://hami.gxdx.org/hami/1553.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="緯來日本HD" group-title="台湾",緯來日本HD
+http://50.7.38.210:8072/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921cac540ff08f82a82
+#EXTINF:-1 tvg-name="緯來綜合HD" group-title="台湾",緯來綜合HD
+http://50.7.38.210:8072/videolandzonghe/playlist.m3u8
+#EXTINF:-1 tvg-name="緯來育樂HD" group-title="台湾",緯來育樂HD
+http://50.7.38.210:8072/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=c5825b23ddcf4e11b350a343e614e69d
+#EXTINF:-1 tvg-name="緯來電影HD" group-title="台湾",緯來電影HD
+http://50.7.38.210:8072/videolandmovie/playlist.m3u8
+#EXTINF:-1 tvg-name="緯來體育HD" group-title="台湾",緯來體育HD
+http://50.7.38.210:8072/videolandsport/playlist.m3u8
+#EXTINF:-1 tvg-name="罪案侦缉频道" group-title="台湾",罪案侦缉频道
+https://hami.gxdx.org/hami/2019.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="華藝中文台" group-title="台湾",華藝中文台
+http://50.7.38.210:8072/weishichinese_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="華視HD" group-title="台湾",華視HD
+http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81
+#EXTINF:-1 tvg-name="达文西频道" group-title="台湾",达文西频道
+https://hami.gxdx.org/hami/1547.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="采昌影剧台" group-title="台湾",采昌影剧台
+https://hami.gxdx.org/hami/1635.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="金光布袋戏" group-title="台湾",金光布袋戏
+https://hami.gxdx.org/hami/1915.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="靖天中文台" group-title="台湾",靖天中文台
+https://hami.gxdx.org/hami/2114.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="靖天卡通" group-title="台湾",靖天卡通
+http://50.7.38.210:8072/jingtiancartoon_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="靖天日本台" group-title="台湾",靖天日本台
+https://hami.gxdx.org/hami/1652.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="靖天育乐台" group-title="台湾",靖天育乐台
+https://hami.gxdx.org/hami/2095.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="靖洋戏剧台" group-title="台湾",靖洋戏剧台
+https://hami.gxdx.org/hami/2096.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="非凡商业台" group-title="台湾",非凡商业台
+https://hami.gxdx.org/hami/1649.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="非凡新聞HD" group-title="台湾",非凡新聞HD
+http://50.7.38.210:8072/feifannews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="麦卡贝综艺" group-title="台湾",麦卡贝综艺
+https://hami.gxdx.org/hami/2115.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="龍祥時代HD" group-title="台湾",龍祥時代HD
+http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2
+#EXTINF:-1 tvg-name="龙华偶像" group-title="台湾",龙华偶像
+https://hami.gxdx.org/hami/1904.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="龙华影剧" group-title="台湾",龙华影剧
+https://hami.gxdx.org/hami/1542.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="龙华戏剧" group-title="台湾",龙华戏剧
+https://hami.gxdx.org/hami/1839.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="龙华电影" group-title="台湾",龙华电影
+https://hami.gxdx.org/hami/1840.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
