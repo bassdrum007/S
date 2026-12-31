@@ -20,7 +20,7 @@ http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8?tid=m48ee99a5dacb15948906
 #EXTINF:-1 tvg-name="凤凰卫视中文台" group-title="凤凰卫视",凤凰卫视中文台
 http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 #EXTINF:-1 tvg-name="凤凰卫视资讯台" group-title="凤凰卫视",凤凰卫视资讯台
-http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 #EXTINF:-1 tvg-name="AMC電影台" group-title="台湾",AMC電影台
 http://50.7.38.210:8072/starmoviesgold_twn/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=002dd50f18cad9ba22d7c4217fc0061e
 #EXTINF:-1 tvg-name="AXN HD" group-title="台湾",AXN HD
